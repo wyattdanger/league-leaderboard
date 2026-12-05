@@ -22,6 +22,7 @@
         "Greater Good": 1,
         "HFEB": 1,
         "White Weenie": 6,
+        "Mono Red Ponza": 4,
         "Sligh": 3,
         "Femeref Enchantress": 1,
         "Survival Welder": 3,
@@ -31,7 +32,6 @@
         "Stiflenought": 1,
         "Enchantress": 3,
         "Mono White Tokens": 1,
-        "Mono Red Ponza": 3,
         "GR Oath Ponza": 1,
         "Burn": 7,
         "Trix": 1,
@@ -153,6 +153,11 @@
           "losses": 7,
           "draws": 0
         },
+        "Mono Red Ponza": {
+          "wins": 5,
+          "losses": 6,
+          "draws": 1
+        },
         "Sligh": {
           "wins": 5,
           "losses": 4,
@@ -197,11 +202,6 @@
           "wins": 0,
           "losses": 3,
           "draws": 0
-        },
-        "Mono Red Ponza": {
-          "wins": 3,
-          "losses": 5,
-          "draws": 1
         },
         "GR Oath Ponza": {
           "wins": 2,
