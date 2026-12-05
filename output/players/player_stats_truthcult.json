@@ -2,25 +2,25 @@
   "username": "truthcult",
   "displayName": "klint",
   "overallStats": {
-    "totalTournaments": 14,
-    "totalPoints": 70,
-    "totalMatches": 42,
-    "matchRecord": "22-16-4",
-    "matchWinPercentage": 0.5714285714285714,
-    "gameRecord": "57-45-1",
-    "gameWinPercentage": 0.5533980582524272,
+    "totalTournaments": 15,
+    "totalPoints": 76,
+    "totalMatches": 45,
+    "matchRecord": "24-17-4",
+    "matchWinPercentage": 0.5777777777777777,
+    "gameRecord": "62-49-1",
+    "gameWinPercentage": 0.5535714285714286,
     "trophies": 1,
     "belts": 0
   },
   "leagueStats": [
     {
       "leagueName": "Q4 2026",
-      "events": 5,
-      "points": 27,
-      "matchRecord": "9-6-0",
-      "matchWinPercentage": 0.6,
-      "gameRecord": "22-15-0",
-      "gameWinPercentage": 0.5945945945945946
+      "events": 6,
+      "points": 33,
+      "matchRecord": "11-7-0",
+      "matchWinPercentage": 0.6111111111111112,
+      "gameRecord": "27-19-0",
+      "gameWinPercentage": 0.5869565217391305
     },
     {
       "leagueName": "Q3 2026",
@@ -44,16 +44,16 @@
   "deckStats": [
     {
       "deckName": "Welder Prison",
-      "events": 10,
-      "matchWins": 18,
-      "matchLosses": 9,
+      "events": 11,
+      "matchWins": 20,
+      "matchLosses": 10,
       "matchDraws": 3,
-      "matchRecord": "18-9-3",
-      "matchWinPercentage": 0.65,
-      "gameWins": 44,
-      "gameLosses": 30,
+      "matchRecord": "20-10-3",
+      "matchWinPercentage": 0.6515151515151515,
+      "gameWins": 49,
+      "gameLosses": 34,
       "gameDraws": 1,
-      "gameWinPercentage": 0.5933333333333334,
+      "gameWinPercentage": 0.5892857142857143,
       "trophies": 1
     },
     {
@@ -75,16 +75,26 @@
     {
       "opponentUsername": "Mookyspulder",
       "opponentDisplayName": "Dan S",
-      "matchesPlayed": 4,
+      "matchesPlayed": 5,
       "matchWins": 2,
-      "matchLosses": 2,
+      "matchLosses": 3,
       "matchDraws": 0,
-      "matchWinPercentage": 0.5,
-      "gameWins": 5,
-      "gameLosses": 5,
+      "matchWinPercentage": 0.4,
+      "gameWins": 6,
+      "gameLosses": 7,
       "gameDraws": 0,
-      "gameWinPercentage": 0.5,
+      "gameWinPercentage": 0.46153846153846156,
       "matches": [
+        {
+          "tournamentId": "521246",
+          "dateDisplay": "December 3, 2026",
+          "result": "L",
+          "playerDeck": "Welder Prison",
+          "opponentDeck": "Clerics",
+          "playerGameWins": 1,
+          "opponentGameWins": 2,
+          "gameDraws": 0
+        },
         {
           "tournamentId": "445685",
           "dateDisplay": "October 1, 2026",
@@ -121,6 +131,96 @@
           "result": "W",
           "playerDeck": "Tinker Welder",
           "opponentDeck": "Psychatog",
+          "playerGameWins": 2,
+          "opponentGameWins": 0,
+          "gameDraws": 0
+        }
+      ]
+    },
+    {
+      "opponentUsername": "mattmanw2",
+      "opponentDisplayName": "mattmanw2",
+      "matchesPlayed": 3,
+      "matchWins": 3,
+      "matchLosses": 0,
+      "matchDraws": 0,
+      "matchWinPercentage": 1,
+      "gameWins": 6,
+      "gameLosses": 2,
+      "gameDraws": 0,
+      "gameWinPercentage": 0.75,
+      "matches": [
+        {
+          "tournamentId": "521246",
+          "dateDisplay": "December 3, 2026",
+          "result": "W",
+          "playerDeck": "Welder Prison",
+          "opponentDeck": "Moneyball",
+          "playerGameWins": 2,
+          "opponentGameWins": 1,
+          "gameDraws": 0
+        },
+        {
+          "tournamentId": "505497",
+          "dateDisplay": "November 12, 2026",
+          "result": "W",
+          "playerDeck": "Welder Prison",
+          "opponentDeck": "Moneyball",
+          "playerGameWins": 2,
+          "opponentGameWins": 1,
+          "gameDraws": 0
+        },
+        {
+          "tournamentId": "445683",
+          "dateDisplay": "September 17, 2026",
+          "result": "W",
+          "playerDeck": "Welder Prison",
+          "opponentDeck": "Moneyball Black",
+          "playerGameWins": 2,
+          "opponentGameWins": 0,
+          "gameDraws": 0
+        }
+      ]
+    },
+    {
+      "opponentUsername": "delofstrom",
+      "opponentDisplayName": "DEL .",
+      "matchesPlayed": 3,
+      "matchWins": 3,
+      "matchLosses": 0,
+      "matchDraws": 0,
+      "matchWinPercentage": 1,
+      "gameWins": 6,
+      "gameLosses": 1,
+      "gameDraws": 0,
+      "gameWinPercentage": 0.8571428571428571,
+      "matches": [
+        {
+          "tournamentId": "521246",
+          "dateDisplay": "December 3, 2026",
+          "result": "W",
+          "playerDeck": "Welder Prison",
+          "opponentDeck": "Survival Welder",
+          "playerGameWins": 2,
+          "opponentGameWins": 1,
+          "gameDraws": 0
+        },
+        {
+          "tournamentId": "510507",
+          "dateDisplay": "November 19, 2026",
+          "result": "W",
+          "playerDeck": "Welder Prison",
+          "opponentDeck": "Survival Welder",
+          "playerGameWins": 2,
+          "opponentGameWins": 0,
+          "gameDraws": 0
+        },
+        {
+          "tournamentId": "499545",
+          "dateDisplay": "November 5, 2026",
+          "result": "W",
+          "playerDeck": "Welder Prison",
+          "opponentDeck": "Survival Welder",
           "playerGameWins": 2,
           "opponentGameWins": 0,
           "gameDraws": 0
@@ -168,76 +268,6 @@
           "opponentDeck": "Moneyball Red",
           "playerGameWins": 2,
           "opponentGameWins": 1,
-          "gameDraws": 0
-        }
-      ]
-    },
-    {
-      "opponentUsername": "delofstrom",
-      "opponentDisplayName": "DEL .",
-      "matchesPlayed": 2,
-      "matchWins": 2,
-      "matchLosses": 0,
-      "matchDraws": 0,
-      "matchWinPercentage": 1,
-      "gameWins": 4,
-      "gameLosses": 0,
-      "gameDraws": 0,
-      "gameWinPercentage": 1,
-      "matches": [
-        {
-          "tournamentId": "510507",
-          "dateDisplay": "November 19, 2026",
-          "result": "W",
-          "playerDeck": "Welder Prison",
-          "opponentDeck": "Survival Welder",
-          "playerGameWins": 2,
-          "opponentGameWins": 0,
-          "gameDraws": 0
-        },
-        {
-          "tournamentId": "499545",
-          "dateDisplay": "November 5, 2026",
-          "result": "W",
-          "playerDeck": "Welder Prison",
-          "opponentDeck": "Survival Welder",
-          "playerGameWins": 2,
-          "opponentGameWins": 0,
-          "gameDraws": 0
-        }
-      ]
-    },
-    {
-      "opponentUsername": "mattmanw2",
-      "opponentDisplayName": "mattmanw2",
-      "matchesPlayed": 2,
-      "matchWins": 2,
-      "matchLosses": 0,
-      "matchDraws": 0,
-      "matchWinPercentage": 1,
-      "gameWins": 4,
-      "gameLosses": 1,
-      "gameDraws": 0,
-      "gameWinPercentage": 0.8,
-      "matches": [
-        {
-          "tournamentId": "505497",
-          "dateDisplay": "November 12, 2026",
-          "result": "W",
-          "playerDeck": "Welder Prison",
-          "opponentDeck": "Moneyball",
-          "playerGameWins": 2,
-          "opponentGameWins": 1,
-          "gameDraws": 0
-        },
-        {
-          "tournamentId": "445683",
-          "dateDisplay": "September 17, 2026",
-          "result": "W",
-          "playerDeck": "Welder Prison",
-          "opponentDeck": "Moneyball Black",
-          "playerGameWins": 2,
-          "opponentGameWins": 0,
           "gameDraws": 0
         }
       ]
@@ -914,6 +944,23 @@
     }
   ],
   "tournamentPerformances": [
+    {
+      "tournamentId": "521246",
+      "date": "2026-12-04T00:07:05Z",
+      "dateDisplay": "December 3, 2026",
+      "playerCount": 19,
+      "trophyCount": 3,
+      "roundCount": 3,
+      "rank": 7,
+      "points": 6,
+      "matchRecord": "2-1-0",
+      "matchWinPercentage": 0.6666666666666666,
+      "gameWins": 5,
+      "gameLosses": 4,
+      "gameDraws": 0,
+      "gameWinPercentage": 0.5555555555555556,
+      "deck": "Welder Prison"
+    },
     {
       "tournamentId": "510507",
       "date": "2026-11-20T00:39:52Z",

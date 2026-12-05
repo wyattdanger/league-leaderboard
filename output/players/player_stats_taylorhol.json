@@ -2,25 +2,25 @@
   "username": "Taylorhol",
   "displayName": "Taylorhol",
   "overallStats": {
-    "totalTournaments": 45,
-    "totalPoints": 208,
-    "totalMatches": 134,
-    "matchRecord": "68-62-4",
-    "matchWinPercentage": 0.5223880597014925,
-    "gameRecord": "165-154-4",
-    "gameWinPercentage": 0.5108359133126935,
-    "trophies": 4,
+    "totalTournaments": 46,
+    "totalPoints": 217,
+    "totalMatches": 137,
+    "matchRecord": "71-62-4",
+    "matchWinPercentage": 0.5328467153284672,
+    "gameRecord": "171-155-4",
+    "gameWinPercentage": 0.5181818181818182,
+    "trophies": 5,
     "belts": 0
   },
   "leagueStats": [
     {
       "leagueName": "Q4 2026",
-      "events": 1,
-      "points": 6,
-      "matchRecord": "2-1-0",
-      "matchWinPercentage": 0.6666666666666666,
-      "gameRecord": "4-4-0",
-      "gameWinPercentage": 0.5
+      "events": 2,
+      "points": 15,
+      "matchRecord": "5-1-0",
+      "matchWinPercentage": 0.8333333333333334,
+      "gameRecord": "10-5-0",
+      "gameWinPercentage": 0.6666666666666666
     },
     {
       "leagueName": "Q3 2026",
@@ -107,17 +107,17 @@
   "deckStats": [
     {
       "deckName": "HFEB",
-      "events": 9,
-      "matchWins": 15,
+      "events": 10,
+      "matchWins": 18,
       "matchLosses": 12,
       "matchDraws": 0,
-      "matchRecord": "15-12-0",
-      "matchWinPercentage": 0.5555555555555556,
-      "gameWins": 33,
-      "gameLosses": 30,
+      "matchRecord": "18-12-0",
+      "matchWinPercentage": 0.6,
+      "gameWins": 39,
+      "gameLosses": 31,
       "gameDraws": 0,
-      "gameWinPercentage": 0.5238095238095238,
-      "trophies": 1
+      "gameWinPercentage": 0.5571428571428572,
+      "trophies": 2
     },
     {
       "deckName": "Terrageddon",
@@ -507,6 +507,91 @@
       ]
     },
     {
+      "opponentUsername": "Tencteri",
+      "opponentDisplayName": "Tencteri",
+      "matchesPlayed": 7,
+      "matchWins": 5,
+      "matchLosses": 2,
+      "matchDraws": 0,
+      "matchWinPercentage": 0.7142857142857143,
+      "gameWins": 10,
+      "gameLosses": 8,
+      "gameDraws": 0,
+      "gameWinPercentage": 0.5555555555555556,
+      "matches": [
+        {
+          "tournamentId": "521246",
+          "dateDisplay": "December 3, 2026",
+          "result": "W",
+          "playerDeck": "HFEB",
+          "opponentDeck": "White Weenie",
+          "playerGameWins": 2,
+          "opponentGameWins": 1,
+          "gameDraws": 0
+        },
+        {
+          "tournamentId": "430556",
+          "dateDisplay": "May 21, 2026",
+          "result": "W",
+          "playerDeck": "4c oath ponza",
+          "opponentDeck": "WW",
+          "playerGameWins": 2,
+          "opponentGameWins": 1,
+          "gameDraws": 0
+        },
+        {
+          "tournamentId": "424009",
+          "dateDisplay": "April 23, 2026",
+          "result": "W",
+          "playerDeck": "Oath Ponza",
+          "opponentDeck": "_",
+          "playerGameWins": 2,
+          "opponentGameWins": 1,
+          "gameDraws": 0
+        },
+        {
+          "tournamentId": "406432",
+          "dateDisplay": "February 19, 2026",
+          "result": "L",
+          "playerDeck": "HFEB",
+          "opponentDeck": "White Weenie",
+          "playerGameWins": 0,
+          "opponentGameWins": 2,
+          "gameDraws": 0
+        },
+        {
+          "tournamentId": "404622",
+          "dateDisplay": "February 12, 2026",
+          "result": "W",
+          "playerDeck": "HFEB",
+          "opponentDeck": "White Weenie",
+          "playerGameWins": 2,
+          "opponentGameWins": 0,
+          "gameDraws": 0
+        },
+        {
+          "tournamentId": "419238",
+          "dateDisplay": "April 2, 2026",
+          "result": "W",
+          "playerDeck": "Oath Ponza",
+          "opponentDeck": "White Weenie",
+          "playerGameWins": 2,
+          "opponentGameWins": 1,
+          "gameDraws": 0
+        },
+        {
+          "tournamentId": "397227",
+          "dateDisplay": "January 15, 2026",
+          "result": "L",
+          "playerDeck": "Enchantress",
+          "opponentDeck": "Tinker",
+          "playerGameWins": 0,
+          "opponentGameWins": 2,
+          "gameDraws": 0
+        }
+      ]
+    },
+    {
       "opponentUsername": "itsCama",
       "opponentDisplayName": "Yosef Harari",
       "matchesPlayed": 7,
@@ -660,81 +745,6 @@
           "result": "L",
           "playerDeck": "Snap Cradle Pop",
           "opponentDeck": "Dreadnought",
-          "playerGameWins": 0,
-          "opponentGameWins": 2,
-          "gameDraws": 0
-        }
-      ]
-    },
-    {
-      "opponentUsername": "Tencteri",
-      "opponentDisplayName": "Tencteri",
-      "matchesPlayed": 6,
-      "matchWins": 4,
-      "matchLosses": 2,
-      "matchDraws": 0,
-      "matchWinPercentage": 0.6666666666666666,
-      "gameWins": 8,
-      "gameLosses": 7,
-      "gameDraws": 0,
-      "gameWinPercentage": 0.5333333333333333,
-      "matches": [
-        {
-          "tournamentId": "430556",
-          "dateDisplay": "May 21, 2026",
-          "result": "W",
-          "playerDeck": "4c oath ponza",
-          "opponentDeck": "WW",
-          "playerGameWins": 2,
-          "opponentGameWins": 1,
-          "gameDraws": 0
-        },
-        {
-          "tournamentId": "424009",
-          "dateDisplay": "April 23, 2026",
-          "result": "W",
-          "playerDeck": "Oath Ponza",
-          "opponentDeck": "_",
-          "playerGameWins": 2,
-          "opponentGameWins": 1,
-          "gameDraws": 0
-        },
-        {
-          "tournamentId": "406432",
-          "dateDisplay": "February 19, 2026",
-          "result": "L",
-          "playerDeck": "HFEB",
-          "opponentDeck": "White Weenie",
-          "playerGameWins": 0,
-          "opponentGameWins": 2,
-          "gameDraws": 0
-        },
-        {
-          "tournamentId": "404622",
-          "dateDisplay": "February 12, 2026",
-          "result": "W",
-          "playerDeck": "HFEB",
-          "opponentDeck": "White Weenie",
-          "playerGameWins": 2,
-          "opponentGameWins": 0,
-          "gameDraws": 0
-        },
-        {
-          "tournamentId": "419238",
-          "dateDisplay": "April 2, 2026",
-          "result": "W",
-          "playerDeck": "Oath Ponza",
-          "opponentDeck": "White Weenie",
-          "playerGameWins": 2,
-          "opponentGameWins": 1,
-          "gameDraws": 0
-        },
-        {
-          "tournamentId": "397227",
-          "dateDisplay": "January 15, 2026",
-          "result": "L",
-          "playerDeck": "Enchantress",
-          "opponentDeck": "Tinker",
           "playerGameWins": 0,
           "opponentGameWins": 2,
           "gameDraws": 0
@@ -1212,6 +1222,51 @@
       ]
     },
     {
+      "opponentUsername": "WillReddy",
+      "opponentDisplayName": "WillReddy",
+      "matchesPlayed": 3,
+      "matchWins": 1,
+      "matchLosses": 2,
+      "matchDraws": 0,
+      "matchWinPercentage": 0.3333333333333333,
+      "gameWins": 3,
+      "gameLosses": 4,
+      "gameDraws": 0,
+      "gameWinPercentage": 0.42857142857142855,
+      "matches": [
+        {
+          "tournamentId": "521246",
+          "dateDisplay": "December 3, 2026",
+          "result": "W",
+          "playerDeck": "HFEB",
+          "opponentDeck": "_",
+          "playerGameWins": 2,
+          "opponentGameWins": 0,
+          "gameDraws": 0
+        },
+        {
+          "tournamentId": "445685",
+          "dateDisplay": "October 1, 2026",
+          "result": "L",
+          "playerDeck": "Pattern Rector",
+          "opponentDeck": "Goblins",
+          "playerGameWins": 0,
+          "opponentGameWins": 2,
+          "gameDraws": 0
+        },
+        {
+          "tournamentId": "422555",
+          "dateDisplay": "April 16, 2026",
+          "result": "L",
+          "playerDeck": "Iggy Pop",
+          "opponentDeck": "Sligh",
+          "playerGameWins": 1,
+          "opponentGameWins": 2,
+          "gameDraws": 0
+        }
+      ]
+    },
+    {
       "opponentUsername": "Mookyspulder",
       "opponentDisplayName": "Dan S",
       "matchesPlayed": 3,
@@ -1437,6 +1492,41 @@
       ]
     },
     {
+      "opponentUsername": "Gaunology",
+      "opponentDisplayName": "Gaunology",
+      "matchesPlayed": 2,
+      "matchWins": 1,
+      "matchLosses": 0,
+      "matchDraws": 1,
+      "matchWinPercentage": 0.75,
+      "gameWins": 3,
+      "gameLosses": 1,
+      "gameDraws": 1,
+      "gameWinPercentage": 0.7,
+      "matches": [
+        {
+          "tournamentId": "521246",
+          "dateDisplay": "December 3, 2026",
+          "result": "W",
+          "playerDeck": "HFEB",
+          "opponentDeck": "Stasis",
+          "playerGameWins": 2,
+          "opponentGameWins": 0,
+          "gameDraws": 0
+        },
+        {
+          "tournamentId": "430556",
+          "dateDisplay": "May 21, 2026",
+          "result": "D",
+          "playerDeck": "4c oath ponza",
+          "opponentDeck": "GW Tusker Oath",
+          "playerGameWins": 1,
+          "opponentGameWins": 1,
+          "gameDraws": 1
+        }
+      ]
+    },
+    {
       "opponentUsername": "LMDB",
       "opponentDisplayName": "LMDB",
       "matchesPlayed": 2,
@@ -1467,41 +1557,6 @@
           "opponentDeck": "BG Survival",
           "playerGameWins": 2,
           "opponentGameWins": 0,
-          "gameDraws": 0
-        }
-      ]
-    },
-    {
-      "opponentUsername": "WillReddy",
-      "opponentDisplayName": "WillReddy",
-      "matchesPlayed": 2,
-      "matchWins": 0,
-      "matchLosses": 2,
-      "matchDraws": 0,
-      "matchWinPercentage": 0,
-      "gameWins": 1,
-      "gameLosses": 4,
-      "gameDraws": 0,
-      "gameWinPercentage": 0.2,
-      "matches": [
-        {
-          "tournamentId": "445685",
-          "dateDisplay": "October 1, 2026",
-          "result": "L",
-          "playerDeck": "Pattern Rector",
-          "opponentDeck": "Goblins",
-          "playerGameWins": 0,
-          "opponentGameWins": 2,
-          "gameDraws": 0
-        },
-        {
-          "tournamentId": "422555",
-          "dateDisplay": "April 16, 2026",
-          "result": "L",
-          "playerDeck": "Iggy Pop",
-          "opponentDeck": "Sligh",
-          "playerGameWins": 1,
-          "opponentGameWins": 2,
           "gameDraws": 0
         }
       ]
@@ -2032,31 +2087,6 @@
       ]
     },
     {
-      "opponentUsername": "Gaunology",
-      "opponentDisplayName": "Gaunology",
-      "matchesPlayed": 1,
-      "matchWins": 0,
-      "matchLosses": 0,
-      "matchDraws": 1,
-      "matchWinPercentage": 0.5,
-      "gameWins": 1,
-      "gameLosses": 1,
-      "gameDraws": 1,
-      "gameWinPercentage": 0.5,
-      "matches": [
-        {
-          "tournamentId": "430556",
-          "dateDisplay": "May 21, 2026",
-          "result": "D",
-          "playerDeck": "4c oath ponza",
-          "opponentDeck": "GW Tusker Oath",
-          "playerGameWins": 1,
-          "opponentGameWins": 1,
-          "gameDraws": 1
-        }
-      ]
-    },
-    {
       "opponentUsername": "LonelyWustl",
       "opponentDisplayName": "Evan Kerr",
       "matchesPlayed": 1,
@@ -2483,6 +2513,23 @@
     }
   ],
   "tournamentPerformances": [
+    {
+      "tournamentId": "521246",
+      "date": "2026-12-04T00:07:05Z",
+      "dateDisplay": "December 3, 2026",
+      "playerCount": 19,
+      "trophyCount": 3,
+      "roundCount": 3,
+      "rank": 3,
+      "points": 9,
+      "matchRecord": "3-0-0",
+      "matchWinPercentage": 1,
+      "gameWins": 6,
+      "gameLosses": 1,
+      "gameDraws": 0,
+      "gameWinPercentage": 0.8571428571428571,
+      "deck": "HFEB"
+    },
     {
       "tournamentId": "481802",
       "date": "2026-10-08T23:48:56Z",

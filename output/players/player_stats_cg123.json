@@ -2,25 +2,25 @@
   "username": "cg123",
   "displayName": "Christopher Garcia",
   "overallStats": {
-    "totalTournaments": 6,
-    "totalPoints": 34,
-    "totalMatches": 17,
-    "matchRecord": "11-5-1",
-    "matchWinPercentage": 0.6764705882352942,
-    "gameRecord": "26-17-1",
-    "gameWinPercentage": 0.5909090909090909,
+    "totalTournaments": 7,
+    "totalPoints": 40,
+    "totalMatches": 20,
+    "matchRecord": "13-6-1",
+    "matchWinPercentage": 0.675,
+    "gameRecord": "30-20-2",
+    "gameWinPercentage": 0.5769230769230769,
     "trophies": 2,
     "belts": 0
   },
   "leagueStats": [
     {
       "leagueName": "Q4 2026",
-      "events": 6,
-      "points": 34,
-      "matchRecord": "11-5-1",
-      "matchWinPercentage": 0.6764705882352942,
-      "gameRecord": "26-17-1",
-      "gameWinPercentage": 0.6022727272727273
+      "events": 7,
+      "points": 40,
+      "matchRecord": "13-6-1",
+      "matchWinPercentage": 0.675,
+      "gameRecord": "30-20-2",
+      "gameWinPercentage": 0.5961538461538461
     }
   ],
   "deckStats": [
@@ -51,6 +51,20 @@
       "gameDraws": 0,
       "gameWinPercentage": 1,
       "trophies": 1
+    },
+    {
+      "deckName": "Sligh",
+      "events": 1,
+      "matchWins": 2,
+      "matchLosses": 1,
+      "matchDraws": 0,
+      "matchRecord": "2-1-0",
+      "matchWinPercentage": 0.6666666666666666,
+      "gameWins": 4,
+      "gameLosses": 3,
+      "gameDraws": 1,
+      "gameWinPercentage": 0.5625,
+      "trophies": 0
     },
     {
       "deckName": "GR Oath Ponza",
@@ -186,6 +200,56 @@
           "opponentDeck": "BW Control",
           "playerGameWins": 2,
           "opponentGameWins": 0,
+          "gameDraws": 0
+        }
+      ]
+    },
+    {
+      "opponentUsername": "minimiz",
+      "opponentDisplayName": "Eli Mizock",
+      "matchesPlayed": 1,
+      "matchWins": 0,
+      "matchLosses": 1,
+      "matchDraws": 0,
+      "matchWinPercentage": 0,
+      "gameWins": 0,
+      "gameLosses": 2,
+      "gameDraws": 1,
+      "gameWinPercentage": 0.16666666666666666,
+      "matches": [
+        {
+          "tournamentId": "521246",
+          "dateDisplay": "December 3, 2026",
+          "result": "L",
+          "playerDeck": "Sligh",
+          "opponentDeck": "_",
+          "playerGameWins": 0,
+          "opponentGameWins": 2,
+          "gameDraws": 1
+        }
+      ]
+    },
+    {
+      "opponentUsername": "delofstrom",
+      "opponentDisplayName": "DEL .",
+      "matchesPlayed": 1,
+      "matchWins": 1,
+      "matchLosses": 0,
+      "matchDraws": 0,
+      "matchWinPercentage": 1,
+      "gameWins": 2,
+      "gameLosses": 1,
+      "gameDraws": 0,
+      "gameWinPercentage": 0.6666666666666666,
+      "matches": [
+        {
+          "tournamentId": "521246",
+          "dateDisplay": "December 3, 2026",
+          "result": "W",
+          "playerDeck": "Sligh",
+          "opponentDeck": "Survival Welder",
+          "playerGameWins": 2,
+          "opponentGameWins": 1,
           "gameDraws": 0
         }
       ]
@@ -492,6 +556,23 @@
     }
   ],
   "tournamentPerformances": [
+    {
+      "tournamentId": "521246",
+      "date": "2026-12-04T00:07:05Z",
+      "dateDisplay": "December 3, 2026",
+      "playerCount": 19,
+      "trophyCount": 3,
+      "roundCount": 3,
+      "rank": 5,
+      "points": 6,
+      "matchRecord": "2-1-0",
+      "matchWinPercentage": 0.6666666666666666,
+      "gameWins": 4,
+      "gameLosses": 3,
+      "gameDraws": 1,
+      "gameWinPercentage": 0.5625,
+      "deck": "Sligh"
+    },
     {
       "tournamentId": "510507",
       "date": "2026-11-20T00:39:52Z",

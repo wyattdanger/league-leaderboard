@@ -2,25 +2,25 @@
   "username": "PCavalcanti",
   "displayName": "PCavalcanti",
   "overallStats": {
-    "totalTournaments": 34,
-    "totalPoints": 164,
-    "totalMatches": 101,
-    "matchRecord": "53-43-5",
-    "matchWinPercentage": 0.5495049504950495,
-    "gameRecord": "138-115-1",
-    "gameWinPercentage": 0.5433070866141733,
+    "totalTournaments": 35,
+    "totalPoints": 170,
+    "totalMatches": 104,
+    "matchRecord": "55-44-5",
+    "matchWinPercentage": 0.5528846153846154,
+    "gameRecord": "142-119-1",
+    "gameWinPercentage": 0.5419847328244275,
     "trophies": 2,
     "belts": 0
   },
   "leagueStats": [
     {
       "leagueName": "Q4 2026",
-      "events": 7,
-      "points": 41,
-      "matchRecord": "13-6-2",
+      "events": 8,
+      "points": 47,
+      "matchRecord": "15-7-2",
       "matchWinPercentage": 0.6666666666666666,
-      "gameRecord": "30-18-1",
-      "gameWinPercentage": 0.6224489795918368
+      "gameRecord": "34-22-1",
+      "gameWinPercentage": 0.6052631578947368
     },
     {
       "leagueName": "Q3 2026",
@@ -84,6 +84,20 @@
       "trophies": 0
     },
     {
+      "deckName": "Elves",
+      "events": 3,
+      "matchWins": 6,
+      "matchLosses": 2,
+      "matchDraws": 1,
+      "matchRecord": "6-2-1",
+      "matchWinPercentage": 0.7222222222222222,
+      "gameWins": 14,
+      "gameLosses": 9,
+      "gameDraws": 1,
+      "gameWinPercentage": 0.6041666666666666,
+      "trophies": 0
+    },
+    {
       "deckName": "Unknown",
       "events": 3,
       "matchWins": 6,
@@ -110,20 +124,6 @@
       "gameDraws": 0,
       "gameWinPercentage": 0.7333333333333333,
       "trophies": 1
-    },
-    {
-      "deckName": "Elves",
-      "events": 2,
-      "matchWins": 4,
-      "matchLosses": 1,
-      "matchDraws": 1,
-      "matchRecord": "4-1-1",
-      "matchWinPercentage": 0.75,
-      "gameWins": 10,
-      "gameLosses": 5,
-      "gameDraws": 1,
-      "gameWinPercentage": 0.65625,
-      "trophies": 0
     },
     {
       "deckName": "RG Goblins",
@@ -309,6 +309,81 @@
     }
   ],
   "headToHead": [
+    {
+      "opponentUsername": "weidnent",
+      "opponentDisplayName": "Nicholas Weidner",
+      "matchesPlayed": 6,
+      "matchWins": 4,
+      "matchLosses": 2,
+      "matchDraws": 0,
+      "matchWinPercentage": 0.6666666666666666,
+      "gameWins": 8,
+      "gameLosses": 7,
+      "gameDraws": 0,
+      "gameWinPercentage": 0.5333333333333333,
+      "matches": [
+        {
+          "tournamentId": "521246",
+          "dateDisplay": "December 3, 2026",
+          "result": "W",
+          "playerDeck": "Elves",
+          "opponentDeck": "Balancing Act",
+          "playerGameWins": 2,
+          "opponentGameWins": 1,
+          "gameDraws": 0
+        },
+        {
+          "tournamentId": "465043",
+          "dateDisplay": "September 10, 2026",
+          "result": "W",
+          "playerDeck": "Burn",
+          "opponentDeck": "GW Slide",
+          "playerGameWins": 2,
+          "opponentGameWins": 0,
+          "gameDraws": 0
+        },
+        {
+          "tournamentId": "458540",
+          "dateDisplay": "August 27, 2026",
+          "result": "W",
+          "playerDeck": "RG Goblins",
+          "opponentDeck": "Oath Ponza",
+          "playerGameWins": 2,
+          "opponentGameWins": 1,
+          "gameDraws": 0
+        },
+        {
+          "tournamentId": "445678",
+          "dateDisplay": "August 13, 2026",
+          "result": "W",
+          "playerDeck": "Mono Red Ponza",
+          "opponentDeck": "The Rock",
+          "playerGameWins": 2,
+          "opponentGameWins": 1,
+          "gameDraws": 0
+        },
+        {
+          "tournamentId": "445677",
+          "dateDisplay": "August 6, 2026",
+          "result": "L",
+          "playerDeck": "Moneyball Black",
+          "opponentDeck": "GW Mad Dogs",
+          "playerGameWins": 0,
+          "opponentGameWins": 2,
+          "gameDraws": 0
+        },
+        {
+          "tournamentId": "445676",
+          "dateDisplay": "July 30, 2026",
+          "result": "L",
+          "playerDeck": "UGr Madness",
+          "opponentDeck": "Balancing Act",
+          "playerGameWins": 0,
+          "opponentGameWins": 2,
+          "gameDraws": 0
+        }
+      ]
+    },
     {
       "opponentUsername": "PetS22",
       "opponentDisplayName": "PetS22",
@@ -590,64 +665,54 @@
       ]
     },
     {
-      "opponentUsername": "weidnent",
-      "opponentDisplayName": "Nicholas Weidner",
-      "matchesPlayed": 5,
-      "matchWins": 3,
-      "matchLosses": 2,
+      "opponentUsername": "Mookyspulder",
+      "opponentDisplayName": "Dan S",
+      "matchesPlayed": 4,
+      "matchWins": 1,
+      "matchLosses": 3,
       "matchDraws": 0,
-      "matchWinPercentage": 0.6,
-      "gameWins": 6,
+      "matchWinPercentage": 0.25,
+      "gameWins": 3,
       "gameLosses": 6,
       "gameDraws": 0,
-      "gameWinPercentage": 0.5,
+      "gameWinPercentage": 0.3333333333333333,
       "matches": [
         {
-          "tournamentId": "465043",
-          "dateDisplay": "September 10, 2026",
-          "result": "W",
-          "playerDeck": "Burn",
-          "opponentDeck": "GW Slide",
-          "playerGameWins": 2,
-          "opponentGameWins": 0,
-          "gameDraws": 0
-        },
-        {
-          "tournamentId": "458540",
-          "dateDisplay": "August 27, 2026",
-          "result": "W",
-          "playerDeck": "RG Goblins",
-          "opponentDeck": "Oath Ponza",
-          "playerGameWins": 2,
-          "opponentGameWins": 1,
-          "gameDraws": 0
-        },
-        {
-          "tournamentId": "445678",
-          "dateDisplay": "August 13, 2026",
-          "result": "W",
-          "playerDeck": "Mono Red Ponza",
-          "opponentDeck": "The Rock",
-          "playerGameWins": 2,
-          "opponentGameWins": 1,
-          "gameDraws": 0
-        },
-        {
-          "tournamentId": "445677",
-          "dateDisplay": "August 6, 2026",
+          "tournamentId": "521246",
+          "dateDisplay": "December 3, 2026",
           "result": "L",
-          "playerDeck": "Moneyball Black",
-          "opponentDeck": "GW Mad Dogs",
+          "playerDeck": "Elves",
+          "opponentDeck": "Clerics",
           "playerGameWins": 0,
           "opponentGameWins": 2,
           "gameDraws": 0
         },
         {
-          "tournamentId": "445676",
-          "dateDisplay": "July 30, 2026",
+          "tournamentId": "493621",
+          "dateDisplay": "October 29, 2026",
           "result": "L",
-          "playerDeck": "UGr Madness",
-          "opponentDeck": "Balancing Act",
+          "playerDeck": "Sligh splash G",
+          "opponentDeck": "Clerics",
+          "playerGameWins": 1,
+          "opponentGameWins": 2,
+          "gameDraws": 0
+        },
+        {
+          "tournamentId": "432258",
+          "dateDisplay": "May 28, 2026",
+          "result": "W",
+          "playerDeck": "Burn",
+          "opponentDeck": "_",
+          "playerGameWins": 2,
+          "opponentGameWins": 0,
+          "gameDraws": 0
+        },
+        {
+          "tournamentId": "439325",
+          "dateDisplay": "June 25, 2026",
+          "result": "L",
+          "playerDeck": "RG Goblins",
+          "opponentDeck": "RB Goblins",
           "playerGameWins": 0,
           "opponentGameWins": 2,
           "gameDraws": 0
@@ -693,51 +758,6 @@
           "result": "L",
           "playerDeck": "GW Survival Armageddon",
           "opponentDeck": "UW Replenish",
-          "playerGameWins": 0,
-          "opponentGameWins": 2,
-          "gameDraws": 0
-        }
-      ]
-    },
-    {
-      "opponentUsername": "Mookyspulder",
-      "opponentDisplayName": "Dan S",
-      "matchesPlayed": 3,
-      "matchWins": 1,
-      "matchLosses": 2,
-      "matchDraws": 0,
-      "matchWinPercentage": 0.3333333333333333,
-      "gameWins": 3,
-      "gameLosses": 4,
-      "gameDraws": 0,
-      "gameWinPercentage": 0.42857142857142855,
-      "matches": [
-        {
-          "tournamentId": "493621",
-          "dateDisplay": "October 29, 2026",
-          "result": "L",
-          "playerDeck": "Sligh splash G",
-          "opponentDeck": "Clerics",
-          "playerGameWins": 1,
-          "opponentGameWins": 2,
-          "gameDraws": 0
-        },
-        {
-          "tournamentId": "432258",
-          "dateDisplay": "May 28, 2026",
-          "result": "W",
-          "playerDeck": "Burn",
-          "opponentDeck": "_",
-          "playerGameWins": 2,
-          "opponentGameWins": 0,
-          "gameDraws": 0
-        },
-        {
-          "tournamentId": "439325",
-          "dateDisplay": "June 25, 2026",
-          "result": "L",
-          "playerDeck": "RG Goblins",
-          "opponentDeck": "RB Goblins",
           "playerGameWins": 0,
           "opponentGameWins": 2,
           "gameDraws": 0
@@ -1385,6 +1405,31 @@
           "opponentDeck": "White Stompy",
           "playerGameWins": 2,
           "opponentGameWins": 0,
+          "gameDraws": 0
+        }
+      ]
+    },
+    {
+      "opponentUsername": "jdmdave",
+      "opponentDisplayName": "David Adelman",
+      "matchesPlayed": 1,
+      "matchWins": 1,
+      "matchLosses": 0,
+      "matchDraws": 0,
+      "matchWinPercentage": 1,
+      "gameWins": 2,
+      "gameLosses": 1,
+      "gameDraws": 0,
+      "gameWinPercentage": 0.6666666666666666,
+      "matches": [
+        {
+          "tournamentId": "521246",
+          "dateDisplay": "December 3, 2026",
+          "result": "W",
+          "playerDeck": "Elves",
+          "opponentDeck": "_",
+          "playerGameWins": 2,
+          "opponentGameWins": 1,
           "gameDraws": 0
         }
       ]
@@ -2116,6 +2161,23 @@
     }
   ],
   "tournamentPerformances": [
+    {
+      "tournamentId": "521246",
+      "date": "2026-12-04T00:07:05Z",
+      "dateDisplay": "December 3, 2026",
+      "playerCount": 19,
+      "trophyCount": 3,
+      "roundCount": 3,
+      "rank": 6,
+      "points": 6,
+      "matchRecord": "2-1-0",
+      "matchWinPercentage": 0.6666666666666666,
+      "gameWins": 4,
+      "gameLosses": 4,
+      "gameDraws": 0,
+      "gameWinPercentage": 0.5,
+      "deck": "Elves"
+    },
     {
       "tournamentId": "510507",
       "date": "2026-11-20T00:39:52Z",

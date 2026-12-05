@@ -3,6 +3,7 @@
     {
       "leagueName": "Q4 2026",
       "tournaments": [
+        521246,
         510507,
         505497,
         499545,
@@ -12,19 +13,26 @@
         445685
       ],
       "deckCounts": {
-        "GAT": 4,
-        "Welder Prison": 6,
+        "Zombie Infestation": 1,
+        "GAT": 5,
+        "Stasis": 4,
+        "Moneyball": 10,
+        "Clerics": 2,
+        "Elves": 6,
+        "Greater Good": 1,
+        "HFEB": 1,
+        "White Weenie": 6,
+        "Sligh": 3,
+        "Femeref Enchantress": 1,
+        "Survival Welder": 3,
+        "Welder Prison": 7,
+        "Balancing Act": 1,
         "Survival Opposition": 2,
-        "Stasis": 3,
-        "Elves": 5,
         "Stiflenought": 1,
         "Enchantress": 3,
-        "White Weenie": 5,
         "Mono White Tokens": 1,
         "Mono Red Ponza": 3,
         "GR Oath Ponza": 1,
-        "Survival Welder": 2,
-        "Moneyball": 8,
         "Burn": 7,
         "Trix": 1,
         "Doomsday Storm": 2,
@@ -42,7 +50,6 @@
         "Gamekeeper Oath": 1,
         "4C Rector Control": 2,
         "Mad Dogs": 1,
-        "Sligh": 2,
         "Zombies": 1,
         "Beefcake": 2,
         "UR Tinker Fling": 1,
@@ -53,7 +60,6 @@
         "GB Rec Sur": 1,
         "UB Tog": 1,
         "Sligh splash G": 3,
-        "Clerics": 1,
         "Blue Disk": 1,
         "Landstill": 4,
         "TerraDreams": 1,
@@ -85,6 +91,8 @@
         "UW Wizards": 1
       },
       "deckTrophies": {
+        "Clerics": 2,
+        "HFEB": 1,
         "Survival Opposition": 1,
         "Burn": 2,
         "Stasis": 1,
@@ -92,7 +100,6 @@
         "White Weenie": 1,
         "UR Tinker Fling": 1,
         "UB Tog": 1,
-        "Clerics": 1,
         "Quiet Dreadnought": 1,
         "Sligh splash G": 1,
         "Moneyball": 2,
@@ -101,29 +108,79 @@
         "GW Control": 1
       },
       "deckMatchStats": {
+        "Zombie Infestation": {
+          "wins": 0,
+          "losses": 2,
+          "draws": 1
+        },
         "GAT": {
-          "wins": 1,
-          "losses": 11,
+          "wins": 3,
+          "losses": 12,
           "draws": 0
         },
-        "Welder Prison": {
+        "Stasis": {
+          "wins": 6,
+          "losses": 4,
+          "draws": 2
+        },
+        "Moneyball": {
+          "wins": 18,
+          "losses": 10,
+          "draws": 1
+        },
+        "Clerics": {
+          "wins": 6,
+          "losses": 0,
+          "draws": 0
+        },
+        "Elves": {
+          "wins": 10,
+          "losses": 7,
+          "draws": 1
+        },
+        "Greater Good": {
+          "wins": 0,
+          "losses": 3,
+          "draws": 0
+        },
+        "HFEB": {
+          "wins": 3,
+          "losses": 0,
+          "draws": 0
+        },
+        "White Weenie": {
           "wins": 11,
           "losses": 7,
+          "draws": 0
+        },
+        "Sligh": {
+          "wins": 5,
+          "losses": 4,
+          "draws": 0
+        },
+        "Femeref Enchantress": {
+          "wins": 1,
+          "losses": 2,
+          "draws": 0
+        },
+        "Survival Welder": {
+          "wins": 1,
+          "losses": 6,
+          "draws": 1
+        },
+        "Welder Prison": {
+          "wins": 13,
+          "losses": 8,
+          "draws": 0
+        },
+        "Balancing Act": {
+          "wins": 2,
+          "losses": 1,
           "draws": 0
         },
         "Survival Opposition": {
           "wins": 4,
           "losses": 1,
-          "draws": 1
-        },
-        "Stasis": {
-          "wins": 5,
-          "losses": 2,
-          "draws": 2
-        },
-        "Elves": {
-          "wins": 8,
-          "losses": 6,
           "draws": 1
         },
         "Stiflenought": {
@@ -135,11 +192,6 @@
           "wins": 4,
           "losses": 3,
           "draws": 1
-        },
-        "White Weenie": {
-          "wins": 10,
-          "losses": 5,
-          "draws": 0
         },
         "Mono White Tokens": {
           "wins": 0,
@@ -154,16 +206,6 @@
         "GR Oath Ponza": {
           "wins": 2,
           "losses": 1,
-          "draws": 0
-        },
-        "Survival Welder": {
-          "wins": 0,
-          "losses": 4,
-          "draws": 1
-        },
-        "Moneyball": {
-          "wins": 16,
-          "losses": 7,
           "draws": 0
         },
         "Burn": {
@@ -251,11 +293,6 @@
           "losses": 1,
           "draws": 0
         },
-        "Sligh": {
-          "wins": 3,
-          "losses": 3,
-          "draws": 0
-        },
         "Zombies": {
           "wins": 2,
           "losses": 1,
@@ -304,11 +341,6 @@
         "Sligh splash G": {
           "wins": 6,
           "losses": 3,
-          "draws": 0
-        },
-        "Clerics": {
-          "wins": 3,
-          "losses": 0,
           "draws": 0
         },
         "Blue Disk": {

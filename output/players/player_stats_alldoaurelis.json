@@ -2,25 +2,25 @@
   "username": "AlldoAurelis",
   "displayName": "AlldoAurelis",
   "overallStats": {
-    "totalTournaments": 25,
-    "totalPoints": 79,
-    "totalMatches": 73,
-    "matchRecord": "26-46-1",
-    "matchWinPercentage": 0.363013698630137,
-    "gameRecord": "73-104-0",
-    "gameWinPercentage": 0.4124293785310734,
+    "totalTournaments": 26,
+    "totalPoints": 85,
+    "totalMatches": 76,
+    "matchRecord": "28-47-1",
+    "matchWinPercentage": 0.375,
+    "gameRecord": "77-107-0",
+    "gameWinPercentage": 0.41847826086956524,
     "trophies": 2,
     "belts": 0
   },
   "leagueStats": [
     {
       "leagueName": "Q4 2026",
-      "events": 6,
-      "points": 12,
-      "matchRecord": "4-14-0",
-      "matchWinPercentage": 0.2222222222222222,
-      "gameRecord": "16-29-0",
-      "gameWinPercentage": 0.35555555555555557
+      "events": 7,
+      "points": 18,
+      "matchRecord": "6-15-0",
+      "matchWinPercentage": 0.2857142857142857,
+      "gameRecord": "20-32-0",
+      "gameWinPercentage": 0.38461538461538464
     },
     {
       "leagueName": "Q3 2026",
@@ -103,6 +103,20 @@
       "trophies": 0
     },
     {
+      "deckName": "GAT",
+      "events": 3,
+      "matchWins": 3,
+      "matchLosses": 6,
+      "matchDraws": 0,
+      "matchRecord": "3-6-0",
+      "matchWinPercentage": 0.3333333333333333,
+      "gameWins": 9,
+      "gameLosses": 13,
+      "gameDraws": 0,
+      "gameWinPercentage": 0.4090909090909091,
+      "trophies": 0
+    },
+    {
       "deckName": "Mad Dogs",
       "events": 2,
       "matchWins": 1,
@@ -114,20 +128,6 @@
       "gameLosses": 10,
       "gameDraws": 0,
       "gameWinPercentage": 0.2857142857142857,
-      "trophies": 0
-    },
-    {
-      "deckName": "GAT",
-      "events": 2,
-      "matchWins": 1,
-      "matchLosses": 5,
-      "matchDraws": 0,
-      "matchRecord": "1-5-0",
-      "matchWinPercentage": 0.16666666666666666,
-      "gameWins": 5,
-      "gameLosses": 10,
-      "gameDraws": 0,
-      "gameWinPercentage": 0.3333333333333333,
       "trophies": 0
     },
     {
@@ -968,6 +968,81 @@
       ]
     },
     {
+      "opponentUsername": "AlfredG",
+      "opponentDisplayName": "AlfredG",
+      "matchesPlayed": 1,
+      "matchWins": 1,
+      "matchLosses": 0,
+      "matchDraws": 0,
+      "matchWinPercentage": 1,
+      "gameWins": 2,
+      "gameLosses": 1,
+      "gameDraws": 0,
+      "gameWinPercentage": 0.6666666666666666,
+      "matches": [
+        {
+          "tournamentId": "521246",
+          "dateDisplay": "December 3, 2026",
+          "result": "W",
+          "playerDeck": "GAT",
+          "opponentDeck": "Zombie Infestation",
+          "playerGameWins": 2,
+          "opponentGameWins": 1,
+          "gameDraws": 0
+        }
+      ]
+    },
+    {
+      "opponentUsername": "jdmdave",
+      "opponentDisplayName": "David Adelman",
+      "matchesPlayed": 1,
+      "matchWins": 1,
+      "matchLosses": 0,
+      "matchDraws": 0,
+      "matchWinPercentage": 1,
+      "gameWins": 2,
+      "gameLosses": 0,
+      "gameDraws": 0,
+      "gameWinPercentage": 1,
+      "matches": [
+        {
+          "tournamentId": "521246",
+          "dateDisplay": "December 3, 2026",
+          "result": "W",
+          "playerDeck": "GAT",
+          "opponentDeck": "_",
+          "playerGameWins": 2,
+          "opponentGameWins": 0,
+          "gameDraws": 0
+        }
+      ]
+    },
+    {
+      "opponentUsername": "minimiz",
+      "opponentDisplayName": "Eli Mizock",
+      "matchesPlayed": 1,
+      "matchWins": 0,
+      "matchLosses": 1,
+      "matchDraws": 0,
+      "matchWinPercentage": 0,
+      "gameWins": 0,
+      "gameLosses": 2,
+      "gameDraws": 0,
+      "gameWinPercentage": 0,
+      "matches": [
+        {
+          "tournamentId": "521246",
+          "dateDisplay": "December 3, 2026",
+          "result": "L",
+          "playerDeck": "GAT",
+          "opponentDeck": "_",
+          "playerGameWins": 0,
+          "opponentGameWins": 2,
+          "gameDraws": 0
+        }
+      ]
+    },
+    {
       "opponentUsername": "michaelatkin31",
       "opponentDisplayName": "michaelatkin31",
       "matchesPlayed": 1,
@@ -1444,6 +1519,23 @@
     }
   ],
   "tournamentPerformances": [
+    {
+      "tournamentId": "521246",
+      "date": "2026-12-04T00:07:05Z",
+      "dateDisplay": "December 3, 2026",
+      "playerCount": 19,
+      "trophyCount": 3,
+      "roundCount": 3,
+      "rank": 8,
+      "points": 6,
+      "matchRecord": "2-1-0",
+      "matchWinPercentage": 0.6666666666666666,
+      "gameWins": 4,
+      "gameLosses": 3,
+      "gameDraws": 0,
+      "gameWinPercentage": 0.5714285714285714,
+      "deck": "GAT"
+    },
     {
       "tournamentId": "510507",
       "date": "2026-11-20T00:39:52Z",

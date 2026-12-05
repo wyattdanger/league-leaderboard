@@ -2,25 +2,25 @@
   "username": "Gaunology",
   "displayName": "Gaunology",
   "overallStats": {
-    "totalTournaments": 26,
-    "totalPoints": 92,
-    "totalMatches": 78,
-    "matchRecord": "26-38-14",
-    "matchWinPercentage": 0.4230769230769231,
-    "gameRecord": "75-97-7",
-    "gameWinPercentage": 0.41899441340782123,
+    "totalTournaments": 27,
+    "totalPoints": 95,
+    "totalMatches": 81,
+    "matchRecord": "27-40-14",
+    "matchWinPercentage": 0.41975308641975306,
+    "gameRecord": "78-101-7",
+    "gameWinPercentage": 0.41935483870967744,
     "trophies": 2,
     "belts": 0
   },
   "leagueStats": [
     {
       "leagueName": "Q4 2026",
-      "events": 2,
-      "points": 9,
-      "matchRecord": "3-3-0",
-      "matchWinPercentage": 0.5,
-      "gameRecord": "6-7-1",
-      "gameWinPercentage": 0.4642857142857143
+      "events": 3,
+      "points": 12,
+      "matchRecord": "4-5-0",
+      "matchWinPercentage": 0.4444444444444444,
+      "gameRecord": "9-11-1",
+      "gameWinPercentage": 0.4523809523809524
     },
     {
       "leagueName": "Q3 2026",
@@ -131,6 +131,20 @@
       "trophies": 1
     },
     {
+      "deckName": "Stasis",
+      "events": 2,
+      "matchWins": 2,
+      "matchLosses": 3,
+      "matchDraws": 1,
+      "matchRecord": "2-3-1",
+      "matchWinPercentage": 0.4166666666666667,
+      "gameWins": 6,
+      "gameLosses": 7,
+      "gameDraws": 1,
+      "gameWinPercentage": 0.4642857142857143,
+      "trophies": 0
+    },
+    {
       "deckName": "Terrageddon",
       "events": 1,
       "matchWins": 2,
@@ -169,20 +183,6 @@
       "gameWins": 3,
       "gameLosses": 3,
       "gameDraws": 0,
-      "gameWinPercentage": 0.5,
-      "trophies": 0
-    },
-    {
-      "deckName": "Stasis",
-      "events": 1,
-      "matchWins": 1,
-      "matchLosses": 1,
-      "matchDraws": 1,
-      "matchRecord": "1-1-1",
-      "matchWinPercentage": 0.5,
-      "gameWins": 3,
-      "gameLosses": 3,
-      "gameDraws": 1,
       "gameWinPercentage": 0.5,
       "trophies": 0
     },
@@ -689,6 +689,41 @@
       ]
     },
     {
+      "opponentUsername": "Taylorhol",
+      "opponentDisplayName": "Taylorhol",
+      "matchesPlayed": 2,
+      "matchWins": 0,
+      "matchLosses": 1,
+      "matchDraws": 1,
+      "matchWinPercentage": 0.25,
+      "gameWins": 1,
+      "gameLosses": 3,
+      "gameDraws": 1,
+      "gameWinPercentage": 0.3,
+      "matches": [
+        {
+          "tournamentId": "521246",
+          "dateDisplay": "December 3, 2026",
+          "result": "L",
+          "playerDeck": "Stasis",
+          "opponentDeck": "HFEB",
+          "playerGameWins": 0,
+          "opponentGameWins": 2,
+          "gameDraws": 0
+        },
+        {
+          "tournamentId": "430556",
+          "dateDisplay": "May 21, 2026",
+          "result": "D",
+          "playerDeck": "GW Tusker Oath",
+          "opponentDeck": "4c oath ponza",
+          "playerGameWins": 1,
+          "opponentGameWins": 1,
+          "gameDraws": 1
+        }
+      ]
+    },
+    {
       "opponentUsername": "KYamada97",
       "opponentDisplayName": "KYamada97",
       "matchesPlayed": 2,
@@ -929,6 +964,56 @@
           "opponentDeck": "Cephalid Breakfast",
           "playerGameWins": 0,
           "opponentGameWins": 2,
+          "gameDraws": 0
+        }
+      ]
+    },
+    {
+      "opponentUsername": "jdmdave",
+      "opponentDisplayName": "David Adelman",
+      "matchesPlayed": 1,
+      "matchWins": 0,
+      "matchLosses": 1,
+      "matchDraws": 0,
+      "matchWinPercentage": 0,
+      "gameWins": 1,
+      "gameLosses": 2,
+      "gameDraws": 0,
+      "gameWinPercentage": 0.3333333333333333,
+      "matches": [
+        {
+          "tournamentId": "521246",
+          "dateDisplay": "December 3, 2026",
+          "result": "L",
+          "playerDeck": "Stasis",
+          "opponentDeck": "_",
+          "playerGameWins": 1,
+          "opponentGameWins": 2,
+          "gameDraws": 0
+        }
+      ]
+    },
+    {
+      "opponentUsername": "knightofthehokeypokey",
+      "opponentDisplayName": "Nick whitson",
+      "matchesPlayed": 1,
+      "matchWins": 1,
+      "matchLosses": 0,
+      "matchDraws": 0,
+      "matchWinPercentage": 1,
+      "gameWins": 2,
+      "gameLosses": 0,
+      "gameDraws": 0,
+      "gameWinPercentage": 1,
+      "matches": [
+        {
+          "tournamentId": "521246",
+          "dateDisplay": "December 3, 2026",
+          "result": "W",
+          "playerDeck": "Stasis",
+          "opponentDeck": "_",
+          "playerGameWins": 2,
+          "opponentGameWins": 0,
           "gameDraws": 0
         }
       ]
@@ -1409,31 +1494,6 @@
       ]
     },
     {
-      "opponentUsername": "Taylorhol",
-      "opponentDisplayName": "Taylorhol",
-      "matchesPlayed": 1,
-      "matchWins": 0,
-      "matchLosses": 0,
-      "matchDraws": 1,
-      "matchWinPercentage": 0.5,
-      "gameWins": 1,
-      "gameLosses": 1,
-      "gameDraws": 1,
-      "gameWinPercentage": 0.5,
-      "matches": [
-        {
-          "tournamentId": "430556",
-          "dateDisplay": "May 21, 2026",
-          "result": "D",
-          "playerDeck": "GW Tusker Oath",
-          "opponentDeck": "4c oath ponza",
-          "playerGameWins": 1,
-          "opponentGameWins": 1,
-          "gameDraws": 1
-        }
-      ]
-    },
-    {
       "opponentUsername": "truthcult",
       "opponentDisplayName": "klint 🫘",
       "matchesPlayed": 1,
@@ -1810,6 +1870,23 @@
     }
   ],
   "tournamentPerformances": [
+    {
+      "tournamentId": "521246",
+      "date": "2026-12-04T00:07:05Z",
+      "dateDisplay": "December 3, 2026",
+      "playerCount": 19,
+      "trophyCount": 3,
+      "roundCount": 3,
+      "rank": 14,
+      "points": 3,
+      "matchRecord": "1-2-0",
+      "matchWinPercentage": 0.3333333333333333,
+      "gameWins": 3,
+      "gameLosses": 4,
+      "gameDraws": 0,
+      "gameWinPercentage": 0.42857142857142855,
+      "deck": "Stasis"
+    },
     {
       "tournamentId": "485761",
       "date": "2026-10-15T23:40:17Z",

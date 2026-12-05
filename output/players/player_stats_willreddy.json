@@ -2,25 +2,25 @@
   "username": "WillReddy",
   "displayName": "WillReddy",
   "overallStats": {
-    "totalTournaments": 25,
-    "totalPoints": 106,
-    "totalMatches": 75,
-    "matchRecord": "35-39-1",
-    "matchWinPercentage": 0.47333333333333333,
-    "gameRecord": "93-93-1",
-    "gameWinPercentage": 0.49732620320855614,
+    "totalTournaments": 26,
+    "totalPoints": 112,
+    "totalMatches": 78,
+    "matchRecord": "37-40-1",
+    "matchWinPercentage": 0.4807692307692308,
+    "gameRecord": "97-96-1",
+    "gameWinPercentage": 0.5,
     "trophies": 0,
     "belts": 0
   },
   "leagueStats": [
     {
       "leagueName": "Q4 2026",
-      "events": 6,
-      "points": 24,
-      "matchRecord": "8-10-0",
-      "matchWinPercentage": 0.4444444444444444,
-      "gameRecord": "23-23-0",
-      "gameWinPercentage": 0.5
+      "events": 7,
+      "points": 30,
+      "matchRecord": "10-11-0",
+      "matchWinPercentage": 0.47619047619047616,
+      "gameRecord": "27-26-0",
+      "gameWinPercentage": 0.5094339622641509
     },
     {
       "leagueName": "Q3 2026",
@@ -71,16 +71,16 @@
   "deckStats": [
     {
       "deckName": "Unknown",
-      "events": 7,
-      "matchWins": 9,
-      "matchLosses": 12,
+      "events": 8,
+      "matchWins": 11,
+      "matchLosses": 13,
       "matchDraws": 0,
-      "matchRecord": "9-12-0",
-      "matchWinPercentage": 0.42857142857142855,
-      "gameWins": 23,
-      "gameLosses": 27,
+      "matchRecord": "11-13-0",
+      "matchWinPercentage": 0.4583333333333333,
+      "gameWins": 27,
+      "gameLosses": 30,
       "gameDraws": 1,
-      "gameWinPercentage": 0.46078431372549017,
+      "gameWinPercentage": 0.47413793103448276,
       "trophies": 0
     },
     {
@@ -268,6 +268,61 @@
   ],
   "headToHead": [
     {
+      "opponentUsername": "Tencteri",
+      "opponentDisplayName": "Tencteri",
+      "matchesPlayed": 4,
+      "matchWins": 2,
+      "matchLosses": 2,
+      "matchDraws": 0,
+      "matchWinPercentage": 0.5,
+      "gameWins": 5,
+      "gameLosses": 6,
+      "gameDraws": 0,
+      "gameWinPercentage": 0.45454545454545453,
+      "matches": [
+        {
+          "tournamentId": "521246",
+          "dateDisplay": "December 3, 2026",
+          "result": "W",
+          "playerDeck": "_",
+          "opponentDeck": "White Weenie",
+          "playerGameWins": 2,
+          "opponentGameWins": 1,
+          "gameDraws": 0
+        },
+        {
+          "tournamentId": "510507",
+          "dateDisplay": "November 19, 2026",
+          "result": "L",
+          "playerDeck": "Mono Red Ponza",
+          "opponentDeck": "White Weenie",
+          "playerGameWins": 1,
+          "opponentGameWins": 2,
+          "gameDraws": 0
+        },
+        {
+          "tournamentId": "485761",
+          "dateDisplay": "October 15, 2026",
+          "result": "L",
+          "playerDeck": "GAT",
+          "opponentDeck": "White Weenie",
+          "playerGameWins": 0,
+          "opponentGameWins": 2,
+          "gameDraws": 0
+        },
+        {
+          "tournamentId": "436157",
+          "dateDisplay": "June 18, 2026",
+          "result": "W",
+          "playerDeck": "_",
+          "opponentDeck": "_",
+          "playerGameWins": 2,
+          "opponentGameWins": 1,
+          "gameDraws": 0
+        }
+      ]
+    },
+    {
       "opponentUsername": "weidnent",
       "opponentDisplayName": "Nicholas Weidner",
       "matchesPlayed": 4,
@@ -433,44 +488,44 @@
       ]
     },
     {
-      "opponentUsername": "Tencteri",
-      "opponentDisplayName": "Tencteri",
+      "opponentUsername": "Taylorhol",
+      "opponentDisplayName": "Taylorhol",
       "matchesPlayed": 3,
-      "matchWins": 1,
-      "matchLosses": 2,
+      "matchWins": 2,
+      "matchLosses": 1,
       "matchDraws": 0,
-      "matchWinPercentage": 0.3333333333333333,
-      "gameWins": 3,
-      "gameLosses": 5,
+      "matchWinPercentage": 0.6666666666666666,
+      "gameWins": 4,
+      "gameLosses": 3,
       "gameDraws": 0,
-      "gameWinPercentage": 0.375,
+      "gameWinPercentage": 0.5714285714285714,
       "matches": [
         {
-          "tournamentId": "510507",
-          "dateDisplay": "November 19, 2026",
+          "tournamentId": "521246",
+          "dateDisplay": "December 3, 2026",
           "result": "L",
-          "playerDeck": "Mono Red Ponza",
-          "opponentDeck": "White Weenie",
-          "playerGameWins": 1,
-          "opponentGameWins": 2,
-          "gameDraws": 0
-        },
-        {
-          "tournamentId": "485761",
-          "dateDisplay": "October 15, 2026",
-          "result": "L",
-          "playerDeck": "GAT",
-          "opponentDeck": "White Weenie",
+          "playerDeck": "_",
+          "opponentDeck": "HFEB",
           "playerGameWins": 0,
           "opponentGameWins": 2,
           "gameDraws": 0
         },
         {
-          "tournamentId": "436157",
-          "dateDisplay": "June 18, 2026",
+          "tournamentId": "445685",
+          "dateDisplay": "October 1, 2026",
           "result": "W",
-          "playerDeck": "_",
-          "opponentDeck": "_",
+          "playerDeck": "Goblins",
+          "opponentDeck": "Pattern Rector",
+          "playerGameWins": 2,
+          "opponentGameWins": 0,
+          "gameDraws": 0
+        },
+        {
+          "tournamentId": "422555",
+          "dateDisplay": "April 16, 2026",
+          "result": "W",
+          "playerDeck": "Sligh",
+          "opponentDeck": "Iggy Pop",
           "playerGameWins": 2,
           "opponentGameWins": 1,
           "gameDraws": 0
@@ -653,41 +708,6 @@
           "opponentDeck": "_",
           "playerGameWins": 2,
           "opponentGameWins": 0,
-          "gameDraws": 0
-        }
-      ]
-    },
-    {
-      "opponentUsername": "Taylorhol",
-      "opponentDisplayName": "Taylorhol",
-      "matchesPlayed": 2,
-      "matchWins": 2,
-      "matchLosses": 0,
-      "matchDraws": 0,
-      "matchWinPercentage": 1,
-      "gameWins": 4,
-      "gameLosses": 1,
-      "gameDraws": 0,
-      "gameWinPercentage": 0.8,
-      "matches": [
-        {
-          "tournamentId": "445685",
-          "dateDisplay": "October 1, 2026",
-          "result": "W",
-          "playerDeck": "Goblins",
-          "opponentDeck": "Pattern Rector",
-          "playerGameWins": 2,
-          "opponentGameWins": 0,
-          "gameDraws": 0
-        },
-        {
-          "tournamentId": "422555",
-          "dateDisplay": "April 16, 2026",
-          "result": "W",
-          "playerDeck": "Sligh",
-          "opponentDeck": "Iggy Pop",
-          "playerGameWins": 2,
-          "opponentGameWins": 1,
           "gameDraws": 0
         }
       ]
@@ -1639,6 +1659,23 @@
     }
   ],
   "tournamentPerformances": [
+    {
+      "tournamentId": "521246",
+      "date": "2026-12-04T00:07:05Z",
+      "dateDisplay": "December 3, 2026",
+      "playerCount": 19,
+      "trophyCount": 3,
+      "roundCount": 3,
+      "rank": 4,
+      "points": 6,
+      "matchRecord": "2-1-0",
+      "matchWinPercentage": 0.6666666666666666,
+      "gameWins": 4,
+      "gameLosses": 3,
+      "gameDraws": 0,
+      "gameWinPercentage": 0.5714285714285714,
+      "deck": "_"
+    },
     {
       "tournamentId": "510507",
       "date": "2026-11-20T00:39:52Z",
