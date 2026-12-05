@@ -60,6 +60,7 @@ export const archetypeAliases: Record<string, string> = {
   'GW Enchantress': 'Enchantress',
   'Enchantress Prison': 'Enchantress',
   'Sam Black Enchantress': 'Enchantress',
+  'Femeref Enchantress': 'Enchantress',
 
   // Survival variants (any name containing "Survival" also matches via fuzzy rule)
   'Survival': 'Survival',

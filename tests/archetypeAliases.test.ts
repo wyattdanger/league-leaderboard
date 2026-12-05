@@ -48,6 +48,7 @@ describe('normalizeDeckName', () => {
     ['Survival Madness', 'Survival'],
     ['Welder Prison', 'Welder'],
     ['Mono White Tokens', 'Tokens'],
+    ['Femeref Enchantress', 'Enchantress'],
     ['UW Wizards', 'Wizards'],
     ['GR Survival Madness Ponza', 'Survival'],
     ['RG Oath', 'Oath Ponza'],
