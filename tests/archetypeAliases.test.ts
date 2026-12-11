@@ -38,9 +38,9 @@ describe('normalizeDeckName', () => {
     ['WUG Threshnought', 'Threshnought'],
     ['Stiflenought', 'Dreadnought'],
     ['UW Stiflenought', 'Dreadnought'],
-    ['GW Oath Ponza', 'Oath Ponza'],
-    ['4c oath ponza', 'Oath Ponza'],
-    ['GW Ponza Oath', 'Oath Ponza'],
+    ['GW Oath Ponza', 'Oath'],
+    ['4c oath ponza', 'Oath'],
+    ['GW Ponza Oath', 'Oath'],
     ['Mono Red Ponza', 'Ponza'],
     ['Terra Oath', 'Oath'],
     ['Lan D Hoath', 'Oath'],
@@ -57,7 +57,7 @@ describe('normalizeDeckName', () => {
     ['Metalworker MUD', 'MUD'],
     ['UW Wizards', 'Wizards'],
     ['GR Survival Madness Ponza', 'Survival'],
-    ['RG Oath', 'Oath Ponza'],
+    ['RG Oath', 'Oath'],
     ['Cradle Control', 'Elves'],
     ['Food Chain Elves', 'Elves'],
     ['RG Burn', 'Burn'],
@@ -69,7 +69,7 @@ describe('normalizeDeckName', () => {
     ['rg goblins', 'Goblins'],
     ['Terraclysm', 'Oath'],
     ['Oath Spec', 'Oath'],
-    ['Oath Ponza', 'Oath Ponza'],
+    ['Oath Ponza', 'Oath'],
   ])('maps %s to %s', (deck, archetype) => {
     expect(normalizeDeckName(deck)).toBe(archetype);
   });

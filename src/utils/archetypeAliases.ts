@@ -16,12 +16,12 @@ export const archetypeAliases: Record<string, string> = {
   'Terraclysm': 'Oath',
   'Oath Spec': 'Oath',
 
-  // Oath Ponza variants (any name containing "Oath" and "Ponza" also matches via fuzzy rule)
-  'Oath Ponza': 'Oath Ponza',
-  'Magnivore Oath': 'Oath Ponza',
-  'RG Ponza': 'Oath Ponza',
-  'RG Oath': 'Oath Ponza',
-  'GW Tusker Oath': 'Oath Ponza',
+  // Oath Ponza variants fold into Oath (any name containing "Oath" and "Ponza" also matches via fuzzy rule)
+  'Oath Ponza': 'Oath',
+  'Magnivore Oath': 'Oath',
+  'RG Ponza': 'Oath',
+  'RG Oath': 'Oath',
+  'GW Tusker Oath': 'Oath',
 
   // Ponza (non-Oath) variants
   'Ponza': 'Ponza',
@@ -279,7 +279,7 @@ export function normalizeDeckName(deckName: string): string {
   }
 
   // Fuzzy matching for common patterns
-  if (lower.includes('oath') && lower.includes('ponza')) return 'Oath Ponza';
+  if (lower.includes('oath') && lower.includes('ponza')) return 'Oath';
   if (lower.includes('moneyball')) return 'Moneyball';
   if (lower.includes('threshnought')) return 'Threshnought';
   if (lower.includes('goblins')) return 'Goblins';
