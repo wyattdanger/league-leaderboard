@@ -69,6 +69,8 @@ export const archetypeAliases: Record<string, string> = {
 
   // Survival variants (any name containing "Survival" also matches via fuzzy rule)
   'Survival': 'Survival',
+  'RecSur Rock': 'Survival',
+  'RecSur NO Bombardment': 'Survival',
   'GB Survival': 'Survival',
   'BG Survival': 'Survival',
   'GR Survival': 'Survival',
@@ -206,7 +208,6 @@ export const archetypeAliases: Record<string, string> = {
   // The Rock variants
   'The Rock': 'The Rock',
   'Gamekeeper Rock': 'The Rock',
-  'RecSur Rock': 'The Rock',
 
   // Tide variants
   'Tide': 'Tide',
