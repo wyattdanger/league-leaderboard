@@ -26,7 +26,12 @@ export const archetypeAliases: Record<string, string> = {
   // Ponza (non-Oath) variants
   'Ponza': 'Ponza',
   'Mono Red Ponza': 'Ponza',
+  'Red Ponza': 'Ponza',
   'Black Ponza': 'Ponza',
+
+  // MUD variants
+  'MUD': 'MUD',
+  'Metalworker MUD': 'MUD',
 
   // Tokens variants
   'Tokens': 'Tokens',
@@ -201,6 +206,7 @@ export const archetypeAliases: Record<string, string> = {
   // The Rock variants
   'The Rock': 'The Rock',
   'Gamekeeper Rock': 'The Rock',
+  'RecSur Rock': 'The Rock',
 
   // Tide variants
   'Tide': 'Tide',
