@@ -2,25 +2,25 @@
   "username": "WillReddy",
   "displayName": "WillReddy",
   "overallStats": {
-    "totalTournaments": 26,
+    "totalTournaments": 27,
     "totalPoints": 112,
-    "totalMatches": 78,
-    "matchRecord": "37-40-1",
-    "matchWinPercentage": 0.4807692307692308,
-    "gameRecord": "97-96-1",
-    "gameWinPercentage": 0.5,
+    "totalMatches": 81,
+    "matchRecord": "37-43-1",
+    "matchWinPercentage": 0.46296296296296297,
+    "gameRecord": "100-102-1",
+    "gameWinPercentage": 0.49261083743842365,
     "trophies": 0,
     "belts": 0
   },
   "leagueStats": [
     {
       "leagueName": "Q4 2026",
-      "events": 7,
+      "events": 8,
       "points": 30,
-      "matchRecord": "10-11-0",
-      "matchWinPercentage": 0.47619047619047616,
-      "gameRecord": "27-26-0",
-      "gameWinPercentage": 0.5094339622641509
+      "matchRecord": "10-14-0",
+      "matchWinPercentage": 0.4166666666666667,
+      "gameRecord": "30-32-0",
+      "gameWinPercentage": 0.4838709677419355
     },
     {
       "leagueName": "Q3 2026",
@@ -252,6 +252,20 @@
       "trophies": 0
     },
     {
+      "deckName": "Aluren",
+      "events": 1,
+      "matchWins": 0,
+      "matchLosses": 3,
+      "matchDraws": 0,
+      "matchRecord": "0-3-0",
+      "matchWinPercentage": 0,
+      "gameWins": 3,
+      "gameLosses": 6,
+      "gameDraws": 0,
+      "gameWinPercentage": 0.3333333333333333,
+      "trophies": 0
+    },
+    {
       "deckName": "GAT",
       "events": 1,
       "matchWins": 0,
@@ -268,18 +282,93 @@
   ],
   "headToHead": [
     {
+      "opponentUsername": "AlldoAurelis",
+      "opponentDisplayName": "AlldoAurelis",
+      "matchesPlayed": 5,
+      "matchWins": 1,
+      "matchLosses": 4,
+      "matchDraws": 0,
+      "matchWinPercentage": 0.2,
+      "gameWins": 5,
+      "gameLosses": 8,
+      "gameDraws": 0,
+      "gameWinPercentage": 0.38461538461538464,
+      "matches": [
+        {
+          "tournamentId": "526163",
+          "dateDisplay": "December 10, 2026",
+          "result": "L",
+          "playerDeck": "Aluren",
+          "opponentDeck": "Gro-a-Tog",
+          "playerGameWins": 1,
+          "opponentGameWins": 2,
+          "gameDraws": 0
+        },
+        {
+          "tournamentId": "493621",
+          "dateDisplay": "October 29, 2026",
+          "result": "W",
+          "playerDeck": "Beefcake",
+          "opponentDeck": "Burn",
+          "playerGameWins": 2,
+          "opponentGameWins": 0,
+          "gameDraws": 0
+        },
+        {
+          "tournamentId": "489140",
+          "dateDisplay": "October 22, 2026",
+          "result": "L",
+          "playerDeck": "Burn",
+          "opponentDeck": "Burn",
+          "playerGameWins": 1,
+          "opponentGameWins": 2,
+          "gameDraws": 0
+        },
+        {
+          "tournamentId": "445678",
+          "dateDisplay": "August 13, 2026",
+          "result": "L",
+          "playerDeck": "Oath Ponza",
+          "opponentDeck": "Moneyball Red",
+          "playerGameWins": 0,
+          "opponentGameWins": 2,
+          "gameDraws": 0
+        },
+        {
+          "tournamentId": "436160",
+          "dateDisplay": "July 9, 2026",
+          "result": "L",
+          "playerDeck": "_",
+          "opponentDeck": "Moneyball Black",
+          "playerGameWins": 1,
+          "opponentGameWins": 2,
+          "gameDraws": 0
+        }
+      ]
+    },
+    {
       "opponentUsername": "Tencteri",
       "opponentDisplayName": "Tencteri",
-      "matchesPlayed": 4,
+      "matchesPlayed": 5,
       "matchWins": 2,
-      "matchLosses": 2,
+      "matchLosses": 3,
       "matchDraws": 0,
-      "matchWinPercentage": 0.5,
-      "gameWins": 5,
-      "gameLosses": 6,
+      "matchWinPercentage": 0.4,
+      "gameWins": 6,
+      "gameLosses": 8,
       "gameDraws": 0,
-      "gameWinPercentage": 0.45454545454545453,
+      "gameWinPercentage": 0.42857142857142855,
       "matches": [
+        {
+          "tournamentId": "526163",
+          "dateDisplay": "December 10, 2026",
+          "result": "L",
+          "playerDeck": "Aluren",
+          "opponentDeck": "White Weenie",
+          "playerGameWins": 1,
+          "opponentGameWins": 2,
+          "gameDraws": 0
+        },
         {
           "tournamentId": "521246",
           "dateDisplay": "December 3, 2026",
@@ -426,61 +515,6 @@
           "result": "L",
           "playerDeck": "UG Tradewind Survival",
           "opponentDeck": "Cradle Control",
-          "playerGameWins": 1,
-          "opponentGameWins": 2,
-          "gameDraws": 0
-        }
-      ]
-    },
-    {
-      "opponentUsername": "AlldoAurelis",
-      "opponentDisplayName": "AlldoAurelis",
-      "matchesPlayed": 4,
-      "matchWins": 1,
-      "matchLosses": 3,
-      "matchDraws": 0,
-      "matchWinPercentage": 0.25,
-      "gameWins": 4,
-      "gameLosses": 6,
-      "gameDraws": 0,
-      "gameWinPercentage": 0.4,
-      "matches": [
-        {
-          "tournamentId": "493621",
-          "dateDisplay": "October 29, 2026",
-          "result": "W",
-          "playerDeck": "Beefcake",
-          "opponentDeck": "Burn",
-          "playerGameWins": 2,
-          "opponentGameWins": 0,
-          "gameDraws": 0
-        },
-        {
-          "tournamentId": "489140",
-          "dateDisplay": "October 22, 2026",
-          "result": "L",
-          "playerDeck": "Burn",
-          "opponentDeck": "Burn",
-          "playerGameWins": 1,
-          "opponentGameWins": 2,
-          "gameDraws": 0
-        },
-        {
-          "tournamentId": "445678",
-          "dateDisplay": "August 13, 2026",
-          "result": "L",
-          "playerDeck": "Oath Ponza",
-          "opponentDeck": "Moneyball Red",
-          "playerGameWins": 0,
-          "opponentGameWins": 2,
-          "gameDraws": 0
-        },
-        {
-          "tournamentId": "436160",
-          "dateDisplay": "July 9, 2026",
-          "result": "L",
-          "playerDeck": "_",
-          "opponentDeck": "Moneyball Black",
           "playerGameWins": 1,
           "opponentGameWins": 2,
           "gameDraws": 0
@@ -708,6 +742,41 @@
           "opponentDeck": "_",
           "playerGameWins": 2,
           "opponentGameWins": 0,
+          "gameDraws": 0
+        }
+      ]
+    },
+    {
+      "opponentUsername": "CalebR",
+      "opponentDisplayName": "CalebR",
+      "matchesPlayed": 2,
+      "matchWins": 0,
+      "matchLosses": 2,
+      "matchDraws": 0,
+      "matchWinPercentage": 0,
+      "gameWins": 2,
+      "gameLosses": 4,
+      "gameDraws": 0,
+      "gameWinPercentage": 0.3333333333333333,
+      "matches": [
+        {
+          "tournamentId": "526163",
+          "dateDisplay": "December 10, 2026",
+          "result": "L",
+          "playerDeck": "Aluren",
+          "opponentDeck": "RecSur Rock",
+          "playerGameWins": 1,
+          "opponentGameWins": 2,
+          "gameDraws": 0
+        },
+        {
+          "tournamentId": "445673",
+          "dateDisplay": "July 16, 2026",
+          "result": "L",
+          "playerDeck": "_",
+          "opponentDeck": "UG Survival Opposition",
+          "playerGameWins": 1,
+          "opponentGameWins": 2,
           "gameDraws": 0
         }
       ]
@@ -1283,31 +1352,6 @@
       ]
     },
     {
-      "opponentUsername": "CalebR",
-      "opponentDisplayName": "CalebR",
-      "matchesPlayed": 1,
-      "matchWins": 0,
-      "matchLosses": 1,
-      "matchDraws": 0,
-      "matchWinPercentage": 0,
-      "gameWins": 1,
-      "gameLosses": 2,
-      "gameDraws": 0,
-      "gameWinPercentage": 0.3333333333333333,
-      "matches": [
-        {
-          "tournamentId": "445673",
-          "dateDisplay": "July 16, 2026",
-          "result": "L",
-          "playerDeck": "_",
-          "opponentDeck": "UG Survival Opposition",
-          "playerGameWins": 1,
-          "opponentGameWins": 2,
-          "gameDraws": 0
-        }
-      ]
-    },
-    {
       "opponentUsername": "Fascinating83",
       "opponentDisplayName": "Rich Arevalo",
       "matchesPlayed": 1,
@@ -1659,6 +1703,23 @@
     }
   ],
   "tournamentPerformances": [
+    {
+      "tournamentId": "526163",
+      "date": "2026-12-11T00:02:16Z",
+      "dateDisplay": "December 10, 2026",
+      "playerCount": 16,
+      "trophyCount": 2,
+      "roundCount": 3,
+      "rank": 16,
+      "points": 0,
+      "matchRecord": "0-3-0",
+      "matchWinPercentage": 0,
+      "gameWins": 3,
+      "gameLosses": 6,
+      "gameDraws": 0,
+      "gameWinPercentage": 0.3333333,
+      "deck": "Aluren"
+    },
     {
       "tournamentId": "521246",
       "date": "2026-12-04T00:07:05Z",

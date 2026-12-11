@@ -2,25 +2,25 @@
   "username": "swbmtg",
   "displayName": "Stephen Bush",
   "overallStats": {
-    "totalTournaments": 65,
-    "totalPoints": 397,
-    "totalMatches": 193,
-    "matchRecord": "129-54-10",
-    "matchWinPercentage": 0.694300518134715,
-    "gameRecord": "291-168-6",
-    "gameWinPercentage": 0.6258064516129033,
-    "trophies": 16,
+    "totalTournaments": 66,
+    "totalPoints": 406,
+    "totalMatches": 196,
+    "matchRecord": "132-54-10",
+    "matchWinPercentage": 0.6989795918367347,
+    "gameRecord": "297-169-6",
+    "gameWinPercentage": 0.6292372881355932,
+    "trophies": 17,
     "belts": 1
   },
   "leagueStats": [
     {
       "leagueName": "Q4 2026",
-      "events": 6,
-      "points": 29,
-      "matchRecord": "9-7-2",
-      "matchWinPercentage": 0.5555555555555556,
-      "gameRecord": "21-18-2",
-      "gameWinPercentage": 0.5365853658536586
+      "events": 7,
+      "points": 38,
+      "matchRecord": "12-7-2",
+      "matchWinPercentage": 0.6190476190476191,
+      "gameRecord": "27-19-2",
+      "gameWinPercentage": 0.5833333333333334
     },
     {
       "leagueName": "Q3 2026",
@@ -148,17 +148,17 @@
     },
     {
       "deckName": "Elves",
-      "events": 6,
-      "matchWins": 13,
+      "events": 7,
+      "matchWins": 16,
       "matchLosses": 5,
       "matchDraws": 0,
-      "matchRecord": "13-5-0",
-      "matchWinPercentage": 0.7222222222222222,
-      "gameWins": 28,
-      "gameLosses": 13,
+      "matchRecord": "16-5-0",
+      "matchWinPercentage": 0.7619047619047619,
+      "gameWins": 34,
+      "gameLosses": 14,
       "gameDraws": 0,
-      "gameWinPercentage": 0.6829268292682927,
-      "trophies": 2
+      "gameWinPercentage": 0.7083333333333334,
+      "trophies": 3
     },
     {
       "deckName": "Naya Terrageddon",
@@ -1803,6 +1803,61 @@
       ]
     },
     {
+      "opponentUsername": "Mookyspulder",
+      "opponentDisplayName": "Dan S",
+      "matchesPlayed": 4,
+      "matchWins": 3,
+      "matchLosses": 1,
+      "matchDraws": 0,
+      "matchWinPercentage": 0.75,
+      "gameWins": 6,
+      "gameLosses": 2,
+      "gameDraws": 1,
+      "gameWinPercentage": 0.7222222222222222,
+      "matches": [
+        {
+          "tournamentId": "526163",
+          "dateDisplay": "December 10, 2026",
+          "result": "W",
+          "playerDeck": "Elves",
+          "opponentDeck": "Psychatog",
+          "playerGameWins": 2,
+          "opponentGameWins": 0,
+          "gameDraws": 0
+        },
+        {
+          "tournamentId": "445673",
+          "dateDisplay": "July 16, 2026",
+          "result": "L",
+          "playerDeck": "Predict Medallion",
+          "opponentDeck": "Mono Black Clerics",
+          "playerGameWins": 0,
+          "opponentGameWins": 1,
+          "gameDraws": 1
+        },
+        {
+          "tournamentId": "436155",
+          "dateDisplay": "June 11, 2026",
+          "result": "W",
+          "playerDeck": "The Rock",
+          "opponentDeck": "Life Clerics",
+          "playerGameWins": 2,
+          "opponentGameWins": 1,
+          "gameDraws": 0
+        },
+        {
+          "tournamentId": "404622",
+          "dateDisplay": "February 12, 2026",
+          "result": "W",
+          "playerDeck": "Terrageddon",
+          "opponentDeck": "Moneyball Black",
+          "playerGameWins": 2,
+          "opponentGameWins": 0,
+          "gameDraws": 0
+        }
+      ]
+    },
+    {
       "opponentUsername": "sylvanisator",
       "opponentDisplayName": "sylvanisator",
       "matchesPlayed": 4,
@@ -1908,6 +1963,51 @@
           "opponentDeck": "Dreadnought",
           "playerGameWins": 2,
           "opponentGameWins": 0,
+          "gameDraws": 0
+        }
+      ]
+    },
+    {
+      "opponentUsername": "CalebR",
+      "opponentDisplayName": "CalebR",
+      "matchesPlayed": 3,
+      "matchWins": 3,
+      "matchLosses": 0,
+      "matchDraws": 0,
+      "matchWinPercentage": 1,
+      "gameWins": 6,
+      "gameLosses": 2,
+      "gameDraws": 0,
+      "gameWinPercentage": 0.75,
+      "matches": [
+        {
+          "tournamentId": "526163",
+          "dateDisplay": "December 10, 2026",
+          "result": "W",
+          "playerDeck": "Elves",
+          "opponentDeck": "RecSur Rock",
+          "playerGameWins": 2,
+          "opponentGameWins": 0,
+          "gameDraws": 0
+        },
+        {
+          "tournamentId": "445678",
+          "dateDisplay": "August 13, 2026",
+          "result": "W",
+          "playerDeck": "Naya Terrageddon",
+          "opponentDeck": "Oath Parfait",
+          "playerGameWins": 2,
+          "opponentGameWins": 1,
+          "gameDraws": 0
+        },
+        {
+          "tournamentId": "445675",
+          "dateDisplay": "July 23, 2026",
+          "result": "W",
+          "playerDeck": "Gush Tithe",
+          "opponentDeck": "4c Oath Ponza",
+          "playerGameWins": 2,
+          "opponentGameWins": 1,
           "gameDraws": 0
         }
       ]
@@ -2133,51 +2233,6 @@
           "opponentDeck": "Moneyball Black",
           "playerGameWins": 1,
           "opponentGameWins": 2,
-          "gameDraws": 0
-        }
-      ]
-    },
-    {
-      "opponentUsername": "Mookyspulder",
-      "opponentDisplayName": "Dan S",
-      "matchesPlayed": 3,
-      "matchWins": 2,
-      "matchLosses": 1,
-      "matchDraws": 0,
-      "matchWinPercentage": 0.6666666666666666,
-      "gameWins": 4,
-      "gameLosses": 2,
-      "gameDraws": 1,
-      "gameWinPercentage": 0.6428571428571429,
-      "matches": [
-        {
-          "tournamentId": "445673",
-          "dateDisplay": "July 16, 2026",
-          "result": "L",
-          "playerDeck": "Predict Medallion",
-          "opponentDeck": "Mono Black Clerics",
-          "playerGameWins": 0,
-          "opponentGameWins": 1,
-          "gameDraws": 1
-        },
-        {
-          "tournamentId": "436155",
-          "dateDisplay": "June 11, 2026",
-          "result": "W",
-          "playerDeck": "The Rock",
-          "opponentDeck": "Life Clerics",
-          "playerGameWins": 2,
-          "opponentGameWins": 1,
-          "gameDraws": 0
-        },
-        {
-          "tournamentId": "404622",
-          "dateDisplay": "February 12, 2026",
-          "result": "W",
-          "playerDeck": "Terrageddon",
-          "opponentDeck": "Moneyball Black",
-          "playerGameWins": 2,
-          "opponentGameWins": 0,
           "gameDraws": 0
         }
       ]
@@ -2413,41 +2468,6 @@
       ]
     },
     {
-      "opponentUsername": "CalebR",
-      "opponentDisplayName": "CalebR",
-      "matchesPlayed": 2,
-      "matchWins": 2,
-      "matchLosses": 0,
-      "matchDraws": 0,
-      "matchWinPercentage": 1,
-      "gameWins": 4,
-      "gameLosses": 2,
-      "gameDraws": 0,
-      "gameWinPercentage": 0.6666666666666666,
-      "matches": [
-        {
-          "tournamentId": "445678",
-          "dateDisplay": "August 13, 2026",
-          "result": "W",
-          "playerDeck": "Naya Terrageddon",
-          "opponentDeck": "Oath Parfait",
-          "playerGameWins": 2,
-          "opponentGameWins": 1,
-          "gameDraws": 0
-        },
-        {
-          "tournamentId": "445675",
-          "dateDisplay": "July 23, 2026",
-          "result": "W",
-          "playerDeck": "Gush Tithe",
-          "opponentDeck": "4c Oath Ponza",
-          "playerGameWins": 2,
-          "opponentGameWins": 1,
-          "gameDraws": 0
-        }
-      ]
-    },
-    {
       "opponentUsername": "AlldoAurelis",
       "opponentDisplayName": "AlldoAurelis",
       "matchesPlayed": 2,
@@ -2653,6 +2673,31 @@
           "opponentDeck": "_",
           "playerGameWins": 2,
           "opponentGameWins": 0,
+          "gameDraws": 0
+        }
+      ]
+    },
+    {
+      "opponentUsername": "vtqep",
+      "opponentDisplayName": "vtqep",
+      "matchesPlayed": 1,
+      "matchWins": 1,
+      "matchLosses": 0,
+      "matchDraws": 0,
+      "matchWinPercentage": 1,
+      "gameWins": 2,
+      "gameLosses": 1,
+      "gameDraws": 0,
+      "gameWinPercentage": 0.6666666666666666,
+      "matches": [
+        {
+          "tournamentId": "526163",
+          "dateDisplay": "December 10, 2026",
+          "result": "W",
+          "playerDeck": "Elves",
+          "opponentDeck": "Metalworker MUD",
+          "playerGameWins": 2,
+          "opponentGameWins": 1,
           "gameDraws": 0
         }
       ]
@@ -3459,6 +3504,23 @@
     }
   ],
   "tournamentPerformances": [
+    {
+      "tournamentId": "526163",
+      "date": "2026-12-11T00:02:16Z",
+      "dateDisplay": "December 10, 2026",
+      "playerCount": 16,
+      "trophyCount": 2,
+      "roundCount": 3,
+      "rank": 1,
+      "points": 9,
+      "matchRecord": "3-0-0",
+      "matchWinPercentage": 1,
+      "gameWins": 6,
+      "gameLosses": 1,
+      "gameDraws": 0,
+      "gameWinPercentage": 0.8571429,
+      "deck": "Elves"
+    },
     {
       "tournamentId": "510507",
       "date": "2026-11-20T00:39:52Z",

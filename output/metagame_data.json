@@ -3,6 +3,7 @@
     {
       "leagueName": "Q4 2026",
       "tournaments": [
+        526163,
         521246,
         510507,
         505497,
@@ -13,15 +14,27 @@
         445685
       ],
       "deckCounts": {
+        "Red Ponza": 1,
+        "Gro-a-Tog": 1,
+        "Oath Spec": 1,
+        "RecSur Rock": 1,
+        "Psychatog": 1,
+        "Replenish": 2,
+        "GR Oath Ponza": 2,
+        "White Weenie": 7,
+        "Aluren": 2,
+        "BW Control": 5,
+        "Moneyball": 11,
+        "Survival Rock": 1,
+        "Elves": 7,
+        "Metalworker MUD": 1,
+        "Doomsday Storm": 3,
         "Zombie Infestation": 1,
         "GAT": 5,
         "Stasis": 4,
-        "Moneyball": 10,
         "Clerics": 2,
-        "Elves": 6,
         "Greater Good": 1,
         "HFEB": 1,
-        "White Weenie": 6,
         "Mono Red Ponza": 4,
         "Sligh": 3,
         "Femeref Enchantress": 1,
@@ -32,16 +45,12 @@
         "Stiflenought": 1,
         "Enchantress": 3,
         "Mono White Tokens": 1,
-        "GR Oath Ponza": 1,
         "Burn": 7,
         "Trix": 1,
-        "Doomsday Storm": 2,
-        "Replenish": 1,
         "The Rock": 2,
         "BR Goblins": 1,
         "U Dreadnought": 2,
         "Reanimator": 1,
-        "BW Control": 4,
         "Gush Tithe": 1,
         "Moneyball Black": 2,
         "Gamekeeper Rock": 1,
@@ -91,6 +100,8 @@
         "UW Wizards": 1
       },
       "deckTrophies": {
+        "Aluren": 1,
+        "Elves": 1,
         "Clerics": 2,
         "HFEB": 1,
         "Survival Opposition": 1,
@@ -108,6 +119,81 @@
         "GW Control": 1
       },
       "deckMatchStats": {
+        "Red Ponza": {
+          "wins": 0,
+          "losses": 2,
+          "draws": 1
+        },
+        "Gro-a-Tog": {
+          "wins": 1,
+          "losses": 2,
+          "draws": 0
+        },
+        "Oath Spec": {
+          "wins": 1,
+          "losses": 2,
+          "draws": 0
+        },
+        "RecSur Rock": {
+          "wins": 1,
+          "losses": 2,
+          "draws": 0
+        },
+        "Psychatog": {
+          "wins": 2,
+          "losses": 1,
+          "draws": 0
+        },
+        "Replenish": {
+          "wins": 3,
+          "losses": 3,
+          "draws": 0
+        },
+        "GR Oath Ponza": {
+          "wins": 3,
+          "losses": 3,
+          "draws": 0
+        },
+        "White Weenie": {
+          "wins": 13,
+          "losses": 8,
+          "draws": 0
+        },
+        "Aluren": {
+          "wins": 3,
+          "losses": 3,
+          "draws": 0
+        },
+        "BW Control": {
+          "wins": 3,
+          "losses": 10,
+          "draws": 2
+        },
+        "Moneyball": {
+          "wins": 19,
+          "losses": 12,
+          "draws": 1
+        },
+        "Survival Rock": {
+          "wins": 2,
+          "losses": 1,
+          "draws": 0
+        },
+        "Elves": {
+          "wins": 13,
+          "losses": 7,
+          "draws": 1
+        },
+        "Metalworker MUD": {
+          "wins": 2,
+          "losses": 1,
+          "draws": 0
+        },
+        "Doomsday Storm": {
+          "wins": 4,
+          "losses": 5,
+          "draws": 0
+        },
         "Zombie Infestation": {
           "wins": 0,
           "losses": 2,
@@ -123,20 +209,10 @@
           "losses": 4,
           "draws": 2
         },
-        "Moneyball": {
-          "wins": 18,
-          "losses": 10,
-          "draws": 1
-        },
         "Clerics": {
           "wins": 6,
           "losses": 0,
           "draws": 0
-        },
-        "Elves": {
-          "wins": 10,
-          "losses": 7,
-          "draws": 1
         },
         "Greater Good": {
           "wins": 0,
@@ -146,11 +222,6 @@
         "HFEB": {
           "wins": 3,
           "losses": 0,
-          "draws": 0
-        },
-        "White Weenie": {
-          "wins": 11,
-          "losses": 7,
           "draws": 0
         },
         "Mono Red Ponza": {
@@ -203,27 +274,12 @@
           "losses": 3,
           "draws": 0
         },
-        "GR Oath Ponza": {
-          "wins": 2,
-          "losses": 1,
-          "draws": 0
-        },
         "Burn": {
           "wins": 12,
           "losses": 9,
           "draws": 0
         },
         "Trix": {
-          "wins": 1,
-          "losses": 2,
-          "draws": 0
-        },
-        "Doomsday Storm": {
-          "wins": 2,
-          "losses": 4,
-          "draws": 0
-        },
-        "Replenish": {
           "wins": 1,
           "losses": 2,
           "draws": 0
@@ -246,11 +302,6 @@
         "Reanimator": {
           "wins": 1,
           "losses": 1,
-          "draws": 1
-        },
-        "BW Control": {
-          "wins": 3,
-          "losses": 8,
           "draws": 1
         },
         "Gush Tithe": {

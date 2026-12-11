@@ -2,25 +2,25 @@
   "username": "SamFeldman",
   "displayName": "Samuel Feldman",
   "overallStats": {
-    "totalTournaments": 10,
-    "totalPoints": 56,
-    "totalMatches": 30,
-    "matchRecord": "18-10-2",
-    "matchWinPercentage": 0.6333333333333333,
-    "gameRecord": "43-27-1",
-    "gameWinPercentage": 0.6056338028169014,
+    "totalTournaments": 11,
+    "totalPoints": 59,
+    "totalMatches": 33,
+    "matchRecord": "19-12-2",
+    "matchWinPercentage": 0.6060606060606061,
+    "gameRecord": "46-32-1",
+    "gameWinPercentage": 0.5822784810126582,
     "trophies": 2,
     "belts": 0
   },
   "leagueStats": [
     {
       "leagueName": "Q4 2026",
-      "events": 3,
-      "points": 16,
-      "matchRecord": "5-3-1",
-      "matchWinPercentage": 0.6111111111111112,
-      "gameRecord": "12-9-1",
-      "gameWinPercentage": 0.5681818181818182
+      "events": 4,
+      "points": 19,
+      "matchRecord": "6-5-1",
+      "matchWinPercentage": 0.5416666666666666,
+      "gameRecord": "15-14-1",
+      "gameWinPercentage": 0.5166666666666667
     },
     {
       "leagueName": "Q3 2026",
@@ -54,6 +54,20 @@
       "gameLosses": 11,
       "gameDraws": 0,
       "gameWinPercentage": 0.47619047619047616,
+      "trophies": 0
+    },
+    {
+      "deckName": "GR Oath Ponza",
+      "events": 2,
+      "matchWins": 3,
+      "matchLosses": 3,
+      "matchDraws": 0,
+      "matchRecord": "3-3-0",
+      "matchWinPercentage": 0.5,
+      "gameWins": 7,
+      "gameLosses": 8,
+      "gameDraws": 0,
+      "gameWinPercentage": 0.4666666666666667,
       "trophies": 0
     },
     {
@@ -113,20 +127,6 @@
       "trophies": 0
     },
     {
-      "deckName": "GR Oath Ponza",
-      "events": 1,
-      "matchWins": 2,
-      "matchLosses": 1,
-      "matchDraws": 0,
-      "matchRecord": "2-1-0",
-      "matchWinPercentage": 0.6666666666666666,
-      "gameWins": 4,
-      "gameLosses": 3,
-      "gameDraws": 0,
-      "gameWinPercentage": 0.5714285714285714,
-      "trophies": 0
-    },
-    {
       "deckName": "Sligh",
       "events": 1,
       "matchWins": 2,
@@ -156,6 +156,76 @@
     }
   ],
   "headToHead": [
+    {
+      "opponentUsername": "mattmanw2",
+      "opponentDisplayName": "mattmanw2",
+      "matchesPlayed": 2,
+      "matchWins": 0,
+      "matchLosses": 2,
+      "matchDraws": 0,
+      "matchWinPercentage": 0,
+      "gameWins": 2,
+      "gameLosses": 4,
+      "gameDraws": 0,
+      "gameWinPercentage": 0.3333333333333333,
+      "matches": [
+        {
+          "tournamentId": "526163",
+          "dateDisplay": "December 10, 2026",
+          "result": "L",
+          "playerDeck": "GR Oath Ponza",
+          "opponentDeck": "Moneyball",
+          "playerGameWins": 1,
+          "opponentGameWins": 2,
+          "gameDraws": 0
+        },
+        {
+          "tournamentId": "424009",
+          "dateDisplay": "April 23, 2026",
+          "result": "L",
+          "playerDeck": "_",
+          "opponentDeck": "Black Rack",
+          "playerGameWins": 1,
+          "opponentGameWins": 2,
+          "gameDraws": 0
+        }
+      ]
+    },
+    {
+      "opponentUsername": "Mookyspulder",
+      "opponentDisplayName": "Dan S",
+      "matchesPlayed": 2,
+      "matchWins": 0,
+      "matchLosses": 2,
+      "matchDraws": 0,
+      "matchWinPercentage": 0,
+      "gameWins": 1,
+      "gameLosses": 4,
+      "gameDraws": 0,
+      "gameWinPercentage": 0.2,
+      "matches": [
+        {
+          "tournamentId": "526163",
+          "dateDisplay": "December 10, 2026",
+          "result": "L",
+          "playerDeck": "GR Oath Ponza",
+          "opponentDeck": "Psychatog",
+          "playerGameWins": 0,
+          "opponentGameWins": 2,
+          "gameDraws": 0
+        },
+        {
+          "tournamentId": "445675",
+          "dateDisplay": "July 23, 2026",
+          "result": "L",
+          "playerDeck": "Sligh",
+          "opponentDeck": "Clerics",
+          "playerGameWins": 1,
+          "opponentGameWins": 2,
+          "gameDraws": 0
+        }
+      ]
+    },
     {
       "opponentUsername": "swbmtg",
       "opponentDisplayName": "Stephen Bush",
@@ -290,6 +360,31 @@
           "result": "W",
           "playerDeck": "GR Oath Ponza",
           "opponentDeck": "GW Oath Ponza",
+          "playerGameWins": 2,
+          "opponentGameWins": 1,
+          "gameDraws": 0
+        }
+      ]
+    },
+    {
+      "opponentUsername": "AlfredG",
+      "opponentDisplayName": "AlfredG",
+      "matchesPlayed": 1,
+      "matchWins": 1,
+      "matchLosses": 0,
+      "matchDraws": 0,
+      "matchWinPercentage": 1,
+      "gameWins": 2,
+      "gameLosses": 1,
+      "gameDraws": 0,
+      "gameWinPercentage": 0.6666666666666666,
+      "matches": [
+        {
+          "tournamentId": "526163",
+          "dateDisplay": "December 10, 2026",
+          "result": "W",
+          "playerDeck": "GR Oath Ponza",
+          "opponentDeck": "Red Ponza",
           "playerGameWins": 2,
           "opponentGameWins": 1,
           "gameDraws": 0
@@ -547,31 +642,6 @@
       ]
     },
     {
-      "opponentUsername": "Mookyspulder",
-      "opponentDisplayName": "Dan S",
-      "matchesPlayed": 1,
-      "matchWins": 0,
-      "matchLosses": 1,
-      "matchDraws": 0,
-      "matchWinPercentage": 0,
-      "gameWins": 1,
-      "gameLosses": 2,
-      "gameDraws": 0,
-      "gameWinPercentage": 0.3333333333333333,
-      "matches": [
-        {
-          "tournamentId": "445675",
-          "dateDisplay": "July 23, 2026",
-          "result": "L",
-          "playerDeck": "Sligh",
-          "opponentDeck": "Clerics",
-          "playerGameWins": 1,
-          "opponentGameWins": 2,
-          "gameDraws": 0
-        }
-      ]
-    },
-    {
       "opponentUsername": "ByerBeware",
       "opponentDisplayName": "ByerBeware",
       "matchesPlayed": 1,
@@ -747,31 +817,6 @@
       ]
     },
     {
-      "opponentUsername": "mattmanw2",
-      "opponentDisplayName": "mattmanw2",
-      "matchesPlayed": 1,
-      "matchWins": 0,
-      "matchLosses": 1,
-      "matchDraws": 0,
-      "matchWinPercentage": 0,
-      "gameWins": 1,
-      "gameLosses": 2,
-      "gameDraws": 0,
-      "gameWinPercentage": 0.3333333333333333,
-      "matches": [
-        {
-          "tournamentId": "424009",
-          "dateDisplay": "April 23, 2026",
-          "result": "L",
-          "playerDeck": "_",
-          "opponentDeck": "Black Rack",
-          "playerGameWins": 1,
-          "opponentGameWins": 2,
-          "gameDraws": 0
-        }
-      ]
-    },
-    {
       "opponentUsername": "Matt_W",
       "opponentDisplayName": "Matt_W",
       "matchesPlayed": 1,
@@ -798,6 +843,23 @@
     }
   ],
   "tournamentPerformances": [
+    {
+      "tournamentId": "526163",
+      "date": "2026-12-11T00:02:16Z",
+      "dateDisplay": "December 10, 2026",
+      "playerCount": 16,
+      "trophyCount": 2,
+      "roundCount": 3,
+      "rank": 13,
+      "points": 3,
+      "matchRecord": "1-2-0",
+      "matchWinPercentage": 0.3333333333333333,
+      "gameWins": 3,
+      "gameLosses": 5,
+      "gameDraws": 0,
+      "gameWinPercentage": 0.375,
+      "deck": "GR Oath Ponza"
+    },
     {
       "tournamentId": "499545",
       "date": "2026-11-06T00:05:05Z",

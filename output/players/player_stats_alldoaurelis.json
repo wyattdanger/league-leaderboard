@@ -2,25 +2,25 @@
   "username": "AlldoAurelis",
   "displayName": "AlldoAurelis",
   "overallStats": {
-    "totalTournaments": 26,
-    "totalPoints": 85,
-    "totalMatches": 76,
-    "matchRecord": "28-47-1",
-    "matchWinPercentage": 0.375,
-    "gameRecord": "77-107-0",
-    "gameWinPercentage": 0.41847826086956524,
+    "totalTournaments": 27,
+    "totalPoints": 88,
+    "totalMatches": 79,
+    "matchRecord": "29-49-1",
+    "matchWinPercentage": 0.37341772151898733,
+    "gameRecord": "81-112-0",
+    "gameWinPercentage": 0.41968911917098445,
     "trophies": 2,
     "belts": 0
   },
   "leagueStats": [
     {
       "leagueName": "Q4 2026",
-      "events": 7,
-      "points": 18,
-      "matchRecord": "6-15-0",
-      "matchWinPercentage": 0.2857142857142857,
-      "gameRecord": "20-32-0",
-      "gameWinPercentage": 0.38461538461538464
+      "events": 8,
+      "points": 21,
+      "matchRecord": "7-17-0",
+      "matchWinPercentage": 0.2916666666666667,
+      "gameRecord": "24-37-0",
+      "gameWinPercentage": 0.39344262295081966
     },
     {
       "leagueName": "Q3 2026",
@@ -159,6 +159,20 @@
       "trophies": 0
     },
     {
+      "deckName": "Gro-a-Tog",
+      "events": 1,
+      "matchWins": 1,
+      "matchLosses": 2,
+      "matchDraws": 0,
+      "matchRecord": "1-2-0",
+      "matchWinPercentage": 0.3333333333333333,
+      "gameWins": 4,
+      "gameLosses": 5,
+      "gameDraws": 0,
+      "gameWinPercentage": 0.4444444444444444,
+      "trophies": 0
+    },
+    {
       "deckName": "UG Madness",
       "events": 1,
       "matchWins": 1,
@@ -273,6 +287,71 @@
           "opponentDeck": "Merfolk",
           "playerGameWins": 2,
           "opponentGameWins": 0,
+          "gameDraws": 0
+        }
+      ]
+    },
+    {
+      "opponentUsername": "WillReddy",
+      "opponentDisplayName": "WillReddy",
+      "matchesPlayed": 5,
+      "matchWins": 4,
+      "matchLosses": 1,
+      "matchDraws": 0,
+      "matchWinPercentage": 0.8,
+      "gameWins": 8,
+      "gameLosses": 5,
+      "gameDraws": 0,
+      "gameWinPercentage": 0.6153846153846154,
+      "matches": [
+        {
+          "tournamentId": "526163",
+          "dateDisplay": "December 10, 2026",
+          "result": "W",
+          "playerDeck": "Gro-a-Tog",
+          "opponentDeck": "Aluren",
+          "playerGameWins": 2,
+          "opponentGameWins": 1,
+          "gameDraws": 0
+        },
+        {
+          "tournamentId": "493621",
+          "dateDisplay": "October 29, 2026",
+          "result": "L",
+          "playerDeck": "Burn",
+          "opponentDeck": "Beefcake",
+          "playerGameWins": 0,
+          "opponentGameWins": 2,
+          "gameDraws": 0
+        },
+        {
+          "tournamentId": "489140",
+          "dateDisplay": "October 22, 2026",
+          "result": "W",
+          "playerDeck": "Burn",
+          "opponentDeck": "Burn",
+          "playerGameWins": 2,
+          "opponentGameWins": 1,
+          "gameDraws": 0
+        },
+        {
+          "tournamentId": "445678",
+          "dateDisplay": "August 13, 2026",
+          "result": "W",
+          "playerDeck": "Moneyball Red",
+          "opponentDeck": "Oath Ponza",
+          "playerGameWins": 2,
+          "opponentGameWins": 0,
+          "gameDraws": 0
+        },
+        {
+          "tournamentId": "436160",
+          "dateDisplay": "July 9, 2026",
+          "result": "W",
+          "playerDeck": "Moneyball Black",
+          "opponentDeck": "_",
+          "playerGameWins": 2,
+          "opponentGameWins": 1,
           "gameDraws": 0
         }
       ]
@@ -468,61 +547,6 @@
           "opponentDeck": "Terrageddon",
           "playerGameWins": 0,
           "opponentGameWins": 2,
-          "gameDraws": 0
-        }
-      ]
-    },
-    {
-      "opponentUsername": "WillReddy",
-      "opponentDisplayName": "WillReddy",
-      "matchesPlayed": 4,
-      "matchWins": 3,
-      "matchLosses": 1,
-      "matchDraws": 0,
-      "matchWinPercentage": 0.75,
-      "gameWins": 6,
-      "gameLosses": 4,
-      "gameDraws": 0,
-      "gameWinPercentage": 0.6,
-      "matches": [
-        {
-          "tournamentId": "493621",
-          "dateDisplay": "October 29, 2026",
-          "result": "L",
-          "playerDeck": "Burn",
-          "opponentDeck": "Beefcake",
-          "playerGameWins": 0,
-          "opponentGameWins": 2,
-          "gameDraws": 0
-        },
-        {
-          "tournamentId": "489140",
-          "dateDisplay": "October 22, 2026",
-          "result": "W",
-          "playerDeck": "Burn",
-          "opponentDeck": "Burn",
-          "playerGameWins": 2,
-          "opponentGameWins": 1,
-          "gameDraws": 0
-        },
-        {
-          "tournamentId": "445678",
-          "dateDisplay": "August 13, 2026",
-          "result": "W",
-          "playerDeck": "Moneyball Red",
-          "opponentDeck": "Oath Ponza",
-          "playerGameWins": 2,
-          "opponentGameWins": 0,
-          "gameDraws": 0
-        },
-        {
-          "tournamentId": "436160",
-          "dateDisplay": "July 9, 2026",
-          "result": "W",
-          "playerDeck": "Moneyball Black",
-          "opponentDeck": "_",
-          "playerGameWins": 2,
-          "opponentGameWins": 1,
           "gameDraws": 0
         }
       ]
@@ -962,6 +986,56 @@
           "playerDeck": "GW Madness",
           "opponentDeck": "Tinker Prison",
           "playerGameWins": 0,
+          "opponentGameWins": 2,
+          "gameDraws": 0
+        }
+      ]
+    },
+    {
+      "opponentUsername": "cg123",
+      "opponentDisplayName": "Christopher Garcia",
+      "matchesPlayed": 1,
+      "matchWins": 0,
+      "matchLosses": 1,
+      "matchDraws": 0,
+      "matchWinPercentage": 0,
+      "gameWins": 1,
+      "gameLosses": 2,
+      "gameDraws": 0,
+      "gameWinPercentage": 0.3333333333333333,
+      "matches": [
+        {
+          "tournamentId": "526163",
+          "dateDisplay": "December 10, 2026",
+          "result": "L",
+          "playerDeck": "Gro-a-Tog",
+          "opponentDeck": "Aluren",
+          "playerGameWins": 1,
+          "opponentGameWins": 2,
+          "gameDraws": 0
+        }
+      ]
+    },
+    {
+      "opponentUsername": "Pjd",
+      "opponentDisplayName": "Pjd",
+      "matchesPlayed": 1,
+      "matchWins": 0,
+      "matchLosses": 1,
+      "matchDraws": 0,
+      "matchWinPercentage": 0,
+      "gameWins": 1,
+      "gameLosses": 2,
+      "gameDraws": 0,
+      "gameWinPercentage": 0.3333333333333333,
+      "matches": [
+        {
+          "tournamentId": "526163",
+          "dateDisplay": "December 10, 2026",
+          "result": "L",
+          "playerDeck": "Gro-a-Tog",
+          "opponentDeck": "Replenish",
+          "playerGameWins": 1,
           "opponentGameWins": 2,
           "gameDraws": 0
         }
@@ -1519,6 +1593,23 @@
     }
   ],
   "tournamentPerformances": [
+    {
+      "tournamentId": "526163",
+      "date": "2026-12-11T00:02:16Z",
+      "dateDisplay": "December 10, 2026",
+      "playerCount": 16,
+      "trophyCount": 2,
+      "roundCount": 3,
+      "rank": 9,
+      "points": 3,
+      "matchRecord": "1-2-0",
+      "matchWinPercentage": 0.3333333333333333,
+      "gameWins": 4,
+      "gameLosses": 5,
+      "gameDraws": 0,
+      "gameWinPercentage": 0.4444444,
+      "deck": "Gro-a-Tog"
+    },
     {
       "tournamentId": "521246",
       "date": "2026-12-04T00:07:05Z",
