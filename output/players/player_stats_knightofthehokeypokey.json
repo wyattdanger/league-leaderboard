@@ -2,40 +2,40 @@
   "username": "knightofthehokeypokey",
   "displayName": "knightofthehokeypokey",
   "overallStats": {
-    "totalTournaments": 2,
-    "totalPoints": 4,
-    "totalMatches": 6,
-    "matchRecord": "1-4-1",
-    "matchWinPercentage": 0.25,
-    "gameRecord": "4-9-1",
-    "gameWinPercentage": 0.2857142857142857,
+    "totalTournaments": 3,
+    "totalPoints": 7,
+    "totalMatches": 9,
+    "matchRecord": "2-6-1",
+    "matchWinPercentage": 0.2777777777777778,
+    "gameRecord": "7-13-1",
+    "gameWinPercentage": 0.3333333333333333,
     "trophies": 0,
     "belts": 0
   },
   "leagueStats": [
     {
       "leagueName": "Q4 2026",
-      "events": 2,
-      "points": 4,
-      "matchRecord": "1-4-1",
-      "matchWinPercentage": 0.25,
-      "gameRecord": "4-9-1",
-      "gameWinPercentage": 0.32142857142857145
+      "events": 3,
+      "points": 7,
+      "matchRecord": "2-6-1",
+      "matchWinPercentage": 0.2777777777777778,
+      "gameRecord": "7-13-1",
+      "gameWinPercentage": 0.35714285714285715
     }
   ],
   "deckStats": [
     {
       "deckName": "Unknown",
-      "events": 1,
-      "matchWins": 1,
-      "matchLosses": 2,
+      "events": 2,
+      "matchWins": 2,
+      "matchLosses": 4,
       "matchDraws": 0,
-      "matchRecord": "1-2-0",
+      "matchRecord": "2-4-0",
       "matchWinPercentage": 0.3333333333333333,
-      "gameWins": 2,
-      "gameLosses": 4,
+      "gameWins": 5,
+      "gameLosses": 8,
       "gameDraws": 0,
-      "gameWinPercentage": 0.3333333333333333,
+      "gameWinPercentage": 0.38461538461538464,
       "trophies": 0
     },
     {
@@ -54,6 +54,91 @@
     }
   ],
   "headToHead": [
+    {
+      "opponentUsername": "Gaunology",
+      "opponentDisplayName": "Gaunology",
+      "matchesPlayed": 2,
+      "matchWins": 1,
+      "matchLosses": 1,
+      "matchDraws": 0,
+      "matchWinPercentage": 0.5,
+      "gameWins": 2,
+      "gameLosses": 2,
+      "gameDraws": 0,
+      "gameWinPercentage": 0.5,
+      "matches": [
+        {
+          "tournamentId": "531058",
+          "dateDisplay": "December 17, 2026",
+          "result": "W",
+          "playerDeck": "_",
+          "opponentDeck": "_",
+          "playerGameWins": 2,
+          "opponentGameWins": 0,
+          "gameDraws": 0
+        },
+        {
+          "tournamentId": "521246",
+          "dateDisplay": "December 3, 2026",
+          "result": "L",
+          "playerDeck": "_",
+          "opponentDeck": "Stasis",
+          "playerGameWins": 0,
+          "opponentGameWins": 2,
+          "gameDraws": 0
+        }
+      ]
+    },
+    {
+      "opponentUsername": "mrsgreivans",
+      "opponentDisplayName": "mrsgreivans",
+      "matchesPlayed": 1,
+      "matchWins": 0,
+      "matchLosses": 1,
+      "matchDraws": 0,
+      "matchWinPercentage": 0,
+      "gameWins": 1,
+      "gameLosses": 2,
+      "gameDraws": 0,
+      "gameWinPercentage": 0.3333333333333333,
+      "matches": [
+        {
+          "tournamentId": "531058",
+          "dateDisplay": "December 17, 2026",
+          "result": "L",
+          "playerDeck": "_",
+          "opponentDeck": "Stiflenought",
+          "playerGameWins": 1,
+          "opponentGameWins": 2,
+          "gameDraws": 0
+        }
+      ]
+    },
+    {
+      "opponentUsername": "minimiz",
+      "opponentDisplayName": "Eli Mizock",
+      "matchesPlayed": 1,
+      "matchWins": 0,
+      "matchLosses": 1,
+      "matchDraws": 0,
+      "matchWinPercentage": 0,
+      "gameWins": 0,
+      "gameLosses": 2,
+      "gameDraws": 0,
+      "gameWinPercentage": 0,
+      "matches": [
+        {
+          "tournamentId": "531058",
+          "dateDisplay": "December 17, 2026",
+          "result": "L",
+          "playerDeck": "_",
+          "opponentDeck": "_",
+          "playerGameWins": 0,
+          "opponentGameWins": 2,
+          "gameDraws": 0
+        }
+      ]
+    },
     {
       "opponentUsername": "AlfredG",
       "opponentDisplayName": "AlfredG",
@@ -153,34 +238,26 @@
           "gameDraws": 0
         }
       ]
-    },
-    {
-      "opponentUsername": "Gaunology",
-      "opponentDisplayName": "Gaunology",
-      "matchesPlayed": 1,
-      "matchWins": 0,
-      "matchLosses": 1,
-      "matchDraws": 0,
-      "matchWinPercentage": 0,
-      "gameWins": 0,
-      "gameLosses": 2,
-      "gameDraws": 0,
-      "gameWinPercentage": 0,
-      "matches": [
-        {
-          "tournamentId": "521246",
-          "dateDisplay": "December 3, 2026",
-          "result": "L",
-          "playerDeck": "_",
-          "opponentDeck": "Stasis",
-          "playerGameWins": 0,
-          "opponentGameWins": 2,
-          "gameDraws": 0
-        }
-      ]
     }
   ],
   "tournamentPerformances": [
+    {
+      "tournamentId": "531058",
+      "date": "2026-12-18T00:01:15Z",
+      "dateDisplay": "December 17, 2026",
+      "playerCount": 19,
+      "trophyCount": 2,
+      "roundCount": 3,
+      "rank": 15,
+      "points": 3,
+      "matchRecord": "1-2-0",
+      "matchWinPercentage": 0.3333333333333333,
+      "gameWins": 3,
+      "gameLosses": 4,
+      "gameDraws": 0,
+      "gameWinPercentage": 0.4285714,
+      "deck": "_"
+    },
     {
       "tournamentId": "526163",
       "date": "2026-12-11T00:02:16Z",

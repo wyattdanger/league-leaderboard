@@ -2,25 +2,25 @@
   "username": "AlldoAurelis",
   "displayName": "AlldoAurelis",
   "overallStats": {
-    "totalTournaments": 27,
-    "totalPoints": 88,
-    "totalMatches": 79,
-    "matchRecord": "29-49-1",
-    "matchWinPercentage": 0.37341772151898733,
-    "gameRecord": "81-112-0",
-    "gameWinPercentage": 0.41968911917098445,
+    "totalTournaments": 28,
+    "totalPoints": 92,
+    "totalMatches": 82,
+    "matchRecord": "30-50-2",
+    "matchWinPercentage": 0.3780487804878049,
+    "gameRecord": "84-114-1",
+    "gameWinPercentage": 0.4221105527638191,
     "trophies": 2,
     "belts": 0
   },
   "leagueStats": [
     {
       "leagueName": "Q4 2026",
-      "events": 8,
-      "points": 21,
-      "matchRecord": "7-17-0",
-      "matchWinPercentage": 0.2916666666666667,
-      "gameRecord": "24-37-0",
-      "gameWinPercentage": 0.39344262295081966
+      "events": 9,
+      "points": 25,
+      "matchRecord": "8-18-1",
+      "matchWinPercentage": 0.3148148148148148,
+      "gameRecord": "27-39-1",
+      "gameWinPercentage": 0.41044776119402987
     },
     {
       "leagueName": "Q3 2026",
@@ -104,16 +104,16 @@
     },
     {
       "deckName": "GAT",
-      "events": 3,
-      "matchWins": 3,
-      "matchLosses": 6,
-      "matchDraws": 0,
-      "matchRecord": "3-6-0",
-      "matchWinPercentage": 0.3333333333333333,
-      "gameWins": 9,
-      "gameLosses": 13,
-      "gameDraws": 0,
-      "gameWinPercentage": 0.4090909090909091,
+      "events": 4,
+      "matchWins": 4,
+      "matchLosses": 7,
+      "matchDraws": 1,
+      "matchRecord": "4-7-1",
+      "matchWinPercentage": 0.375,
+      "gameWins": 12,
+      "gameLosses": 15,
+      "gameDraws": 1,
+      "gameWinPercentage": 0.44642857142857145,
       "trophies": 0
     },
     {
@@ -992,6 +992,56 @@
       ]
     },
     {
+      "opponentUsername": "Babytaco826",
+      "opponentDisplayName": "Babytaco826",
+      "matchesPlayed": 1,
+      "matchWins": 0,
+      "matchLosses": 1,
+      "matchDraws": 0,
+      "matchWinPercentage": 0,
+      "gameWins": 1,
+      "gameLosses": 2,
+      "gameDraws": 0,
+      "gameWinPercentage": 0.3333333333333333,
+      "matches": [
+        {
+          "tournamentId": "531058",
+          "dateDisplay": "December 17, 2026",
+          "result": "L",
+          "playerDeck": "GAT",
+          "opponentDeck": "HFEB",
+          "playerGameWins": 1,
+          "opponentGameWins": 2,
+          "gameDraws": 0
+        }
+      ]
+    },
+    {
+      "opponentUsername": "tjndj",
+      "opponentDisplayName": "tjndj",
+      "matchesPlayed": 1,
+      "matchWins": 0,
+      "matchLosses": 0,
+      "matchDraws": 1,
+      "matchWinPercentage": 0.5,
+      "gameWins": 0,
+      "gameLosses": 0,
+      "gameDraws": 1,
+      "gameWinPercentage": 0.5,
+      "matches": [
+        {
+          "tournamentId": "531058",
+          "dateDisplay": "December 17, 2026",
+          "result": "D",
+          "playerDeck": "GAT",
+          "opponentDeck": "_",
+          "playerGameWins": 0,
+          "opponentGameWins": 0,
+          "gameDraws": 1
+        }
+      ]
+    },
+    {
       "opponentUsername": "cg123",
       "opponentDisplayName": "Christopher Garcia",
       "matchesPlayed": 1,
@@ -1593,6 +1643,23 @@
     }
   ],
   "tournamentPerformances": [
+    {
+      "tournamentId": "531058",
+      "date": "2026-12-18T00:01:15Z",
+      "dateDisplay": "December 17, 2026",
+      "playerCount": 19,
+      "trophyCount": 2,
+      "roundCount": 3,
+      "rank": 12,
+      "points": 4,
+      "matchRecord": "1-1-1",
+      "matchWinPercentage": 0.5,
+      "gameWins": 3,
+      "gameLosses": 2,
+      "gameDraws": 1,
+      "gameWinPercentage": 0.5555556,
+      "deck": "GAT"
+    },
     {
       "tournamentId": "526163",
       "date": "2026-12-11T00:02:16Z",

@@ -3,6 +3,7 @@
     {
       "leagueName": "Q4 2026",
       "tournaments": [
+        531058,
         526163,
         521246,
         510507,
@@ -14,6 +15,17 @@
         445685
       ],
       "deckCounts": {
+        "GAT": 6,
+        "ZIMS": 1,
+        "HFEB": 5,
+        "Oath": 1,
+        "GW Enchantress": 1,
+        "Pox": 1,
+        "White Weenie": 8,
+        "Survival Welder": 4,
+        "Stiflenought": 2,
+        "Elves": 8,
+        "Mad Dogs": 2,
         "Red Ponza": 1,
         "Gro-a-Tog": 1,
         "Oath Spec": 1,
@@ -21,28 +33,22 @@
         "Psychatog": 1,
         "Replenish": 2,
         "GR Oath Ponza": 2,
-        "White Weenie": 7,
         "Aluren": 2,
         "BW Control": 5,
         "Moneyball": 11,
         "Survival Rock": 1,
-        "Elves": 7,
         "Metalworker MUD": 1,
         "Doomsday Storm": 3,
         "Zombie Infestation": 1,
-        "GAT": 5,
         "Stasis": 4,
         "Clerics": 2,
         "Greater Good": 1,
-        "HFEB": 1,
         "Mono Red Ponza": 4,
         "Sligh": 3,
         "Femeref Enchantress": 1,
-        "Survival Welder": 3,
         "Welder Prison": 7,
         "Balancing Act": 1,
         "Survival Opposition": 2,
-        "Stiflenought": 1,
         "Enchantress": 3,
         "Mono White Tokens": 1,
         "Burn": 7,
@@ -58,7 +64,6 @@
         "UG Survival Madness": 1,
         "Gamekeeper Oath": 1,
         "4C Rector Control": 2,
-        "Mad Dogs": 1,
         "Zombies": 1,
         "Beefcake": 2,
         "UR Tinker Fling": 1,
@@ -100,10 +105,11 @@
         "UW Wizards": 1
       },
       "deckTrophies": {
+        "GW Enchantress": 1,
+        "HFEB": 2,
         "Aluren": 1,
         "Elves": 1,
         "Clerics": 2,
-        "HFEB": 1,
         "Survival Opposition": 1,
         "Burn": 2,
         "Stasis": 1,
@@ -119,6 +125,61 @@
         "GW Control": 1
       },
       "deckMatchStats": {
+        "GAT": {
+          "wins": 4,
+          "losses": 13,
+          "draws": 1
+        },
+        "ZIMS": {
+          "wins": 0,
+          "losses": 3,
+          "draws": 0
+        },
+        "HFEB": {
+          "wins": 12,
+          "losses": 3,
+          "draws": 0
+        },
+        "Oath": {
+          "wins": 2,
+          "losses": 1,
+          "draws": 0
+        },
+        "GW Enchantress": {
+          "wins": 3,
+          "losses": 0,
+          "draws": 0
+        },
+        "Pox": {
+          "wins": 1,
+          "losses": 2,
+          "draws": 0
+        },
+        "White Weenie": {
+          "wins": 14,
+          "losses": 10,
+          "draws": 0
+        },
+        "Survival Welder": {
+          "wins": 1,
+          "losses": 9,
+          "draws": 1
+        },
+        "Stiflenought": {
+          "wins": 4,
+          "losses": 2,
+          "draws": 0
+        },
+        "Elves": {
+          "wins": 14,
+          "losses": 9,
+          "draws": 1
+        },
+        "Mad Dogs": {
+          "wins": 4,
+          "losses": 2,
+          "draws": 0
+        },
         "Red Ponza": {
           "wins": 0,
           "losses": 2,
@@ -154,11 +215,6 @@
           "losses": 3,
           "draws": 0
         },
-        "White Weenie": {
-          "wins": 13,
-          "losses": 8,
-          "draws": 0
-        },
         "Aluren": {
           "wins": 3,
           "losses": 3,
@@ -179,11 +235,6 @@
           "losses": 1,
           "draws": 0
         },
-        "Elves": {
-          "wins": 13,
-          "losses": 7,
-          "draws": 1
-        },
         "Metalworker MUD": {
           "wins": 2,
           "losses": 1,
@@ -199,11 +250,6 @@
           "losses": 2,
           "draws": 1
         },
-        "GAT": {
-          "wins": 3,
-          "losses": 12,
-          "draws": 0
-        },
         "Stasis": {
           "wins": 6,
           "losses": 4,
@@ -217,11 +263,6 @@
         "Greater Good": {
           "wins": 0,
           "losses": 3,
-          "draws": 0
-        },
-        "HFEB": {
-          "wins": 3,
-          "losses": 0,
           "draws": 0
         },
         "Mono Red Ponza": {
@@ -239,11 +280,6 @@
           "losses": 2,
           "draws": 0
         },
-        "Survival Welder": {
-          "wins": 1,
-          "losses": 6,
-          "draws": 1
-        },
         "Welder Prison": {
           "wins": 13,
           "losses": 8,
@@ -258,11 +294,6 @@
           "wins": 4,
           "losses": 1,
           "draws": 1
-        },
-        "Stiflenought": {
-          "wins": 2,
-          "losses": 1,
-          "draws": 0
         },
         "Enchantress": {
           "wins": 4,
@@ -338,11 +369,6 @@
           "wins": 1,
           "losses": 3,
           "draws": 2
-        },
-        "Mad Dogs": {
-          "wins": 2,
-          "losses": 1,
-          "draws": 0
         },
         "Zombies": {
           "wins": 2,

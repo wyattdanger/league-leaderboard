@@ -2,25 +2,25 @@
   "username": "Taylorhol",
   "displayName": "Taylorhol",
   "overallStats": {
-    "totalTournaments": 46,
-    "totalPoints": 217,
-    "totalMatches": 137,
-    "matchRecord": "71-62-4",
-    "matchWinPercentage": 0.5328467153284672,
-    "gameRecord": "171-155-4",
-    "gameWinPercentage": 0.5181818181818182,
-    "trophies": 5,
+    "totalTournaments": 47,
+    "totalPoints": 226,
+    "totalMatches": 140,
+    "matchRecord": "74-62-4",
+    "matchWinPercentage": 0.5428571428571428,
+    "gameRecord": "177-157-4",
+    "gameWinPercentage": 0.5236686390532544,
+    "trophies": 6,
     "belts": 0
   },
   "leagueStats": [
     {
       "leagueName": "Q4 2026",
-      "events": 2,
-      "points": 15,
-      "matchRecord": "5-1-0",
-      "matchWinPercentage": 0.8333333333333334,
-      "gameRecord": "10-5-0",
-      "gameWinPercentage": 0.6666666666666666
+      "events": 3,
+      "points": 24,
+      "matchRecord": "8-1-0",
+      "matchWinPercentage": 0.8888888888888888,
+      "gameRecord": "16-7-0",
+      "gameWinPercentage": 0.6956521739130435
     },
     {
       "leagueName": "Q3 2026",
@@ -107,17 +107,17 @@
   "deckStats": [
     {
       "deckName": "HFEB",
-      "events": 10,
-      "matchWins": 18,
+      "events": 11,
+      "matchWins": 21,
       "matchLosses": 12,
       "matchDraws": 0,
-      "matchRecord": "18-12-0",
-      "matchWinPercentage": 0.6,
-      "gameWins": 39,
-      "gameLosses": 31,
+      "matchRecord": "21-12-0",
+      "matchWinPercentage": 0.6363636363636364,
+      "gameWins": 45,
+      "gameLosses": 33,
       "gameDraws": 0,
-      "gameWinPercentage": 0.5571428571428572,
-      "trophies": 2
+      "gameWinPercentage": 0.5769230769230769,
+      "trophies": 3
     },
     {
       "deckName": "Terrageddon",
@@ -509,16 +509,26 @@
     {
       "opponentUsername": "Tencteri",
       "opponentDisplayName": "Tencteri",
-      "matchesPlayed": 7,
-      "matchWins": 5,
+      "matchesPlayed": 8,
+      "matchWins": 6,
       "matchLosses": 2,
       "matchDraws": 0,
-      "matchWinPercentage": 0.7142857142857143,
-      "gameWins": 10,
+      "matchWinPercentage": 0.75,
+      "gameWins": 12,
       "gameLosses": 8,
       "gameDraws": 0,
-      "gameWinPercentage": 0.5555555555555556,
+      "gameWinPercentage": 0.6,
       "matches": [
+        {
+          "tournamentId": "531058",
+          "dateDisplay": "December 17, 2026",
+          "result": "W",
+          "playerDeck": "HFEB",
+          "opponentDeck": "White Weenie",
+          "playerGameWins": 2,
+          "opponentGameWins": 0,
+          "gameDraws": 0
+        },
         {
           "tournamentId": "521246",
           "dateDisplay": "December 3, 2026",
@@ -1912,6 +1922,56 @@
       ]
     },
     {
+      "opponentUsername": "mrsgreivans",
+      "opponentDisplayName": "mrsgreivans",
+      "matchesPlayed": 1,
+      "matchWins": 1,
+      "matchLosses": 0,
+      "matchDraws": 0,
+      "matchWinPercentage": 1,
+      "gameWins": 2,
+      "gameLosses": 1,
+      "gameDraws": 0,
+      "gameWinPercentage": 0.6666666666666666,
+      "matches": [
+        {
+          "tournamentId": "531058",
+          "dateDisplay": "December 17, 2026",
+          "result": "W",
+          "playerDeck": "HFEB",
+          "opponentDeck": "Stiflenought",
+          "playerGameWins": 2,
+          "opponentGameWins": 1,
+          "gameDraws": 0
+        }
+      ]
+    },
+    {
+      "opponentUsername": "wintermute00",
+      "opponentDisplayName": "wintermute00",
+      "matchesPlayed": 1,
+      "matchWins": 1,
+      "matchLosses": 0,
+      "matchDraws": 0,
+      "matchWinPercentage": 1,
+      "gameWins": 2,
+      "gameLosses": 1,
+      "gameDraws": 0,
+      "gameWinPercentage": 0.6666666666666666,
+      "matches": [
+        {
+          "tournamentId": "531058",
+          "dateDisplay": "December 17, 2026",
+          "result": "W",
+          "playerDeck": "HFEB",
+          "opponentDeck": "_",
+          "playerGameWins": 2,
+          "opponentGameWins": 1,
+          "gameDraws": 0
+        }
+      ]
+    },
+    {
       "opponentUsername": "Maew",
       "opponentDisplayName": "Maew",
       "matchesPlayed": 1,
@@ -2513,6 +2573,23 @@
     }
   ],
   "tournamentPerformances": [
+    {
+      "tournamentId": "531058",
+      "date": "2026-12-18T00:01:15Z",
+      "dateDisplay": "December 17, 2026",
+      "playerCount": 19,
+      "trophyCount": 2,
+      "roundCount": 3,
+      "rank": 2,
+      "points": 9,
+      "matchRecord": "3-0-0",
+      "matchWinPercentage": 1,
+      "gameWins": 6,
+      "gameLosses": 2,
+      "gameDraws": 0,
+      "gameWinPercentage": 0.75,
+      "deck": "HFEB"
+    },
     {
       "tournamentId": "521246",
       "date": "2026-12-04T00:07:05Z",

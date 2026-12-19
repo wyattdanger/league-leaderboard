@@ -2,25 +2,25 @@
   "username": "Tencteri",
   "displayName": "Tencteri",
   "overallStats": {
-    "totalTournaments": 51,
-    "totalPoints": 206,
-    "totalMatches": 149,
-    "matchRecord": "66-75-8",
-    "matchWinPercentage": 0.4697986577181208,
-    "gameRecord": "172-181-7",
-    "gameWinPercentage": 0.4777777777777778,
+    "totalTournaments": 52,
+    "totalPoints": 209,
+    "totalMatches": 152,
+    "matchRecord": "67-77-8",
+    "matchWinPercentage": 0.46710526315789475,
+    "gameRecord": "175-186-7",
+    "gameWinPercentage": 0.47554347826086957,
     "trophies": 2,
     "belts": 0
   },
   "leagueStats": [
     {
       "leagueName": "Q4 2026",
-      "events": 8,
-      "points": 45,
-      "matchRecord": "15-9-0",
-      "matchWinPercentage": 0.625,
-      "gameRecord": "33-22-1",
-      "gameWinPercentage": 0.5982142857142857
+      "events": 9,
+      "points": 48,
+      "matchRecord": "16-11-0",
+      "matchWinPercentage": 0.5925925925925926,
+      "gameRecord": "36-27-1",
+      "gameWinPercentage": 0.5703125
     },
     {
       "leagueName": "Q3 2026",
@@ -107,16 +107,16 @@
   "deckStats": [
     {
       "deckName": "White Weenie",
-      "events": 17,
-      "matchWins": 27,
-      "matchLosses": 19,
+      "events": 18,
+      "matchWins": 28,
+      "matchLosses": 21,
       "matchDraws": 3,
-      "matchRecord": "27-19-3",
-      "matchWinPercentage": 0.5816326530612245,
-      "gameWins": 66,
-      "gameLosses": 47,
+      "matchRecord": "28-21-3",
+      "matchWinPercentage": 0.5673076923076923,
+      "gameWins": 69,
+      "gameLosses": 52,
       "gameDraws": 3,
-      "gameWinPercentage": 0.5818965517241379,
+      "gameWinPercentage": 0.5685483870967742,
       "trophies": 2
     },
     {
@@ -362,16 +362,26 @@
     {
       "opponentUsername": "Taylorhol",
       "opponentDisplayName": "Taylorhol",
-      "matchesPlayed": 7,
+      "matchesPlayed": 8,
       "matchWins": 2,
-      "matchLosses": 5,
+      "matchLosses": 6,
       "matchDraws": 0,
-      "matchWinPercentage": 0.2857142857142857,
+      "matchWinPercentage": 0.25,
       "gameWins": 8,
-      "gameLosses": 10,
+      "gameLosses": 12,
       "gameDraws": 0,
-      "gameWinPercentage": 0.4444444444444444,
+      "gameWinPercentage": 0.4,
       "matches": [
+        {
+          "tournamentId": "531058",
+          "dateDisplay": "December 17, 2026",
+          "result": "L",
+          "playerDeck": "White Weenie",
+          "opponentDeck": "HFEB",
+          "playerGameWins": 0,
+          "opponentGameWins": 2,
+          "gameDraws": 0
+        },
         {
           "tournamentId": "521246",
           "dateDisplay": "December 3, 2026",
@@ -1145,6 +1155,61 @@
       ]
     },
     {
+      "opponentUsername": "delofstrom",
+      "opponentDisplayName": "DEL .",
+      "matchesPlayed": 4,
+      "matchWins": 3,
+      "matchLosses": 1,
+      "matchDraws": 0,
+      "matchWinPercentage": 0.75,
+      "gameWins": 6,
+      "gameLosses": 3,
+      "gameDraws": 0,
+      "gameWinPercentage": 0.6666666666666666,
+      "matches": [
+        {
+          "tournamentId": "531058",
+          "dateDisplay": "December 17, 2026",
+          "result": "W",
+          "playerDeck": "White Weenie",
+          "opponentDeck": "Survival Welder",
+          "playerGameWins": 2,
+          "opponentGameWins": 1,
+          "gameDraws": 0
+        },
+        {
+          "tournamentId": "436155",
+          "dateDisplay": "June 11, 2026",
+          "result": "W",
+          "playerDeck": "10 Land Stompy",
+          "opponentDeck": "UG Survival Opposition",
+          "playerGameWins": 2,
+          "opponentGameWins": 0,
+          "gameDraws": 0
+        },
+        {
+          "tournamentId": "404622",
+          "dateDisplay": "February 12, 2026",
+          "result": "L",
+          "playerDeck": "White Weenie",
+          "opponentDeck": "Survival Welder",
+          "playerGameWins": 0,
+          "opponentGameWins": 2,
+          "gameDraws": 0
+        },
+        {
+          "tournamentId": "321687",
+          "dateDisplay": "June 5, 2025",
+          "result": "W",
+          "playerDeck": "_",
+          "opponentDeck": "_",
+          "playerGameWins": 2,
+          "opponentGameWins": 0,
+          "gameDraws": 0
+        }
+      ]
+    },
+    {
       "opponentUsername": "weidnent",
       "opponentDisplayName": "Nicholas Weidner",
       "matchesPlayed": 4,
@@ -1251,51 +1316,6 @@
           "playerGameWins": 0,
           "opponentGameWins": 0,
           "gameDraws": 3
-        }
-      ]
-    },
-    {
-      "opponentUsername": "delofstrom",
-      "opponentDisplayName": "DEL .",
-      "matchesPlayed": 3,
-      "matchWins": 2,
-      "matchLosses": 1,
-      "matchDraws": 0,
-      "matchWinPercentage": 0.6666666666666666,
-      "gameWins": 4,
-      "gameLosses": 2,
-      "gameDraws": 0,
-      "gameWinPercentage": 0.6666666666666666,
-      "matches": [
-        {
-          "tournamentId": "436155",
-          "dateDisplay": "June 11, 2026",
-          "result": "W",
-          "playerDeck": "10 Land Stompy",
-          "opponentDeck": "UG Survival Opposition",
-          "playerGameWins": 2,
-          "opponentGameWins": 0,
-          "gameDraws": 0
-        },
-        {
-          "tournamentId": "404622",
-          "dateDisplay": "February 12, 2026",
-          "result": "L",
-          "playerDeck": "White Weenie",
-          "opponentDeck": "Survival Welder",
-          "playerGameWins": 0,
-          "opponentGameWins": 2,
-          "gameDraws": 0
-        },
-        {
-          "tournamentId": "321687",
-          "dateDisplay": "June 5, 2025",
-          "result": "W",
-          "playerDeck": "_",
-          "opponentDeck": "_",
-          "playerGameWins": 2,
-          "opponentGameWins": 0,
-          "gameDraws": 0
         }
       ]
     },
@@ -1928,6 +1948,31 @@
           "result": "L",
           "playerDeck": "_",
           "opponentDeck": "_",
+          "playerGameWins": 1,
+          "opponentGameWins": 2,
+          "gameDraws": 0
+        }
+      ]
+    },
+    {
+      "opponentUsername": "dmeza",
+      "opponentDisplayName": "dmeza",
+      "matchesPlayed": 1,
+      "matchWins": 0,
+      "matchLosses": 1,
+      "matchDraws": 0,
+      "matchWinPercentage": 0,
+      "gameWins": 1,
+      "gameLosses": 2,
+      "gameDraws": 0,
+      "gameWinPercentage": 0.3333333333333333,
+      "matches": [
+        {
+          "tournamentId": "531058",
+          "dateDisplay": "December 17, 2026",
+          "result": "L",
+          "playerDeck": "White Weenie",
+          "opponentDeck": "HFEB",
           "playerGameWins": 1,
           "opponentGameWins": 2,
           "gameDraws": 0
@@ -2761,6 +2806,23 @@
     }
   ],
   "tournamentPerformances": [
+    {
+      "tournamentId": "531058",
+      "date": "2026-12-18T00:01:15Z",
+      "dateDisplay": "December 17, 2026",
+      "playerCount": 19,
+      "trophyCount": 2,
+      "roundCount": 3,
+      "rank": 13,
+      "points": 3,
+      "matchRecord": "1-2-0",
+      "matchWinPercentage": 0.3333333333333333,
+      "gameWins": 3,
+      "gameLosses": 5,
+      "gameDraws": 0,
+      "gameWinPercentage": 0.375,
+      "deck": "White Weenie"
+    },
     {
       "tournamentId": "526163",
       "date": "2026-12-11T00:02:16Z",

@@ -2,25 +2,25 @@
   "username": "delofstrom",
   "displayName": "DEL .",
   "overallStats": {
-    "totalTournaments": 26,
+    "totalTournaments": 27,
     "totalPoints": 64,
-    "totalMatches": 75,
-    "matchRecord": "19-49-7",
-    "matchWinPercentage": 0.3,
-    "gameRecord": "66-112-5",
-    "gameWinPercentage": 0.36065573770491804,
+    "totalMatches": 78,
+    "matchRecord": "19-52-7",
+    "matchWinPercentage": 0.28846153846153844,
+    "gameRecord": "67-118-5",
+    "gameWinPercentage": 0.3526315789473684,
     "trophies": 0,
     "belts": 0
   },
   "leagueStats": [
     {
       "leagueName": "Q4 2026",
-      "events": 3,
+      "events": 4,
       "points": 4,
-      "matchRecord": "1-6-1",
-      "matchWinPercentage": 0.1875,
-      "gameRecord": "5-12-3",
-      "gameWinPercentage": 0.325
+      "matchRecord": "1-9-1",
+      "matchWinPercentage": 0.13636363636363635,
+      "gameRecord": "6-18-3",
+      "gameWinPercentage": 0.2777777777777778
     },
     {
       "leagueName": "Q3 2026",
@@ -94,16 +94,16 @@
     },
     {
       "deckName": "Survival Welder",
-      "events": 9,
+      "events": 10,
       "matchWins": 8,
-      "matchLosses": 15,
+      "matchLosses": 18,
       "matchDraws": 3,
-      "matchRecord": "8-15-3",
-      "matchWinPercentage": 0.36538461538461536,
-      "gameWins": 24,
-      "gameLosses": 36,
+      "matchRecord": "8-18-3",
+      "matchWinPercentage": 0.3275862068965517,
+      "gameWins": 25,
+      "gameLosses": 42,
       "gameDraws": 3,
-      "gameWinPercentage": 0.40476190476190477,
+      "gameWinPercentage": 0.37857142857142856,
       "trophies": 0
     },
     {
@@ -181,16 +181,26 @@
     {
       "opponentUsername": "swbmtg",
       "opponentDisplayName": "Stephen Bush",
-      "matchesPlayed": 6,
+      "matchesPlayed": 7,
       "matchWins": 0,
-      "matchLosses": 5,
+      "matchLosses": 6,
       "matchDraws": 1,
-      "matchWinPercentage": 0.08333333333333333,
+      "matchWinPercentage": 0.07142857142857142,
       "gameWins": 3,
-      "gameLosses": 11,
+      "gameLosses": 13,
       "gameDraws": 0,
-      "gameWinPercentage": 0.21428571428571427,
+      "gameWinPercentage": 0.1875,
       "matches": [
+        {
+          "tournamentId": "531058",
+          "dateDisplay": "December 17, 2026",
+          "result": "L",
+          "playerDeck": "Survival Welder",
+          "opponentDeck": "Elves",
+          "playerGameWins": 0,
+          "opponentGameWins": 2,
+          "gameDraws": 0
+        },
         {
           "tournamentId": "445681",
           "dateDisplay": "September 3, 2026",
@@ -319,6 +329,61 @@
       ]
     },
     {
+      "opponentUsername": "Tencteri",
+      "opponentDisplayName": "Tencteri",
+      "matchesPlayed": 4,
+      "matchWins": 1,
+      "matchLosses": 3,
+      "matchDraws": 0,
+      "matchWinPercentage": 0.25,
+      "gameWins": 3,
+      "gameLosses": 6,
+      "gameDraws": 0,
+      "gameWinPercentage": 0.3333333333333333,
+      "matches": [
+        {
+          "tournamentId": "531058",
+          "dateDisplay": "December 17, 2026",
+          "result": "L",
+          "playerDeck": "Survival Welder",
+          "opponentDeck": "White Weenie",
+          "playerGameWins": 1,
+          "opponentGameWins": 2,
+          "gameDraws": 0
+        },
+        {
+          "tournamentId": "436155",
+          "dateDisplay": "June 11, 2026",
+          "result": "L",
+          "playerDeck": "UG Survival Opposition",
+          "opponentDeck": "10 Land Stompy",
+          "playerGameWins": 0,
+          "opponentGameWins": 2,
+          "gameDraws": 0
+        },
+        {
+          "tournamentId": "404622",
+          "dateDisplay": "February 12, 2026",
+          "result": "W",
+          "playerDeck": "Survival Welder",
+          "opponentDeck": "White Weenie",
+          "playerGameWins": 2,
+          "opponentGameWins": 0,
+          "gameDraws": 0
+        },
+        {
+          "tournamentId": "321687",
+          "dateDisplay": "June 5, 2025",
+          "result": "L",
+          "playerDeck": "_",
+          "opponentDeck": "_",
+          "playerGameWins": 0,
+          "opponentGameWins": 2,
+          "gameDraws": 0
+        }
+      ]
+    },
+    {
       "opponentUsername": "sylvanisator",
       "opponentDisplayName": "sylvanisator",
       "matchesPlayed": 4,
@@ -429,6 +494,51 @@
       ]
     },
     {
+      "opponentUsername": "Gaunology",
+      "opponentDisplayName": "Gaunology",
+      "matchesPlayed": 3,
+      "matchWins": 0,
+      "matchLosses": 3,
+      "matchDraws": 0,
+      "matchWinPercentage": 0,
+      "gameWins": 1,
+      "gameLosses": 6,
+      "gameDraws": 0,
+      "gameWinPercentage": 0.14285714285714285,
+      "matches": [
+        {
+          "tournamentId": "531058",
+          "dateDisplay": "December 17, 2026",
+          "result": "L",
+          "playerDeck": "Survival Welder",
+          "opponentDeck": "_",
+          "playerGameWins": 0,
+          "opponentGameWins": 2,
+          "gameDraws": 0
+        },
+        {
+          "tournamentId": "436155",
+          "dateDisplay": "June 11, 2026",
+          "result": "L",
+          "playerDeck": "UG Survival Opposition",
+          "opponentDeck": "4C Terrageddon",
+          "playerGameWins": 1,
+          "opponentGameWins": 2,
+          "gameDraws": 0
+        },
+        {
+          "tournamentId": "404622",
+          "dateDisplay": "February 12, 2026",
+          "result": "L",
+          "playerDeck": "Survival Welder",
+          "opponentDeck": "Terra Oath",
+          "playerGameWins": 0,
+          "opponentGameWins": 2,
+          "gameDraws": 0
+        }
+      ]
+    },
+    {
       "opponentUsername": "truthcult",
       "opponentDisplayName": "klint",
       "matchesPlayed": 3,
@@ -514,51 +624,6 @@
           "opponentDeck": "_",
           "playerGameWins": 1,
           "opponentGameWins": 1,
-          "gameDraws": 0
-        }
-      ]
-    },
-    {
-      "opponentUsername": "Tencteri",
-      "opponentDisplayName": "Tencteri",
-      "matchesPlayed": 3,
-      "matchWins": 1,
-      "matchLosses": 2,
-      "matchDraws": 0,
-      "matchWinPercentage": 0.3333333333333333,
-      "gameWins": 2,
-      "gameLosses": 4,
-      "gameDraws": 0,
-      "gameWinPercentage": 0.3333333333333333,
-      "matches": [
-        {
-          "tournamentId": "436155",
-          "dateDisplay": "June 11, 2026",
-          "result": "L",
-          "playerDeck": "UG Survival Opposition",
-          "opponentDeck": "10 Land Stompy",
-          "playerGameWins": 0,
-          "opponentGameWins": 2,
-          "gameDraws": 0
-        },
-        {
-          "tournamentId": "404622",
-          "dateDisplay": "February 12, 2026",
-          "result": "W",
-          "playerDeck": "Survival Welder",
-          "opponentDeck": "White Weenie",
-          "playerGameWins": 2,
-          "opponentGameWins": 0,
-          "gameDraws": 0
-        },
-        {
-          "tournamentId": "321687",
-          "dateDisplay": "June 5, 2025",
-          "result": "L",
-          "playerDeck": "_",
-          "opponentDeck": "_",
-          "playerGameWins": 0,
-          "opponentGameWins": 2,
           "gameDraws": 0
         }
       ]
@@ -708,41 +773,6 @@
           "playerDeck": "UG Survival Opposition",
           "opponentDeck": "Mono Red Ponza",
           "playerGameWins": 1,
-          "opponentGameWins": 2,
-          "gameDraws": 0
-        }
-      ]
-    },
-    {
-      "opponentUsername": "Gaunology",
-      "opponentDisplayName": "Gaunology",
-      "matchesPlayed": 2,
-      "matchWins": 0,
-      "matchLosses": 2,
-      "matchDraws": 0,
-      "matchWinPercentage": 0,
-      "gameWins": 1,
-      "gameLosses": 4,
-      "gameDraws": 0,
-      "gameWinPercentage": 0.2,
-      "matches": [
-        {
-          "tournamentId": "436155",
-          "dateDisplay": "June 11, 2026",
-          "result": "L",
-          "playerDeck": "UG Survival Opposition",
-          "opponentDeck": "4C Terrageddon",
-          "playerGameWins": 1,
-          "opponentGameWins": 2,
-          "gameDraws": 0
-        },
-        {
-          "tournamentId": "404622",
-          "dateDisplay": "February 12, 2026",
-          "result": "L",
-          "playerDeck": "Survival Welder",
-          "opponentDeck": "Terra Oath",
-          "playerGameWins": 0,
           "opponentGameWins": 2,
           "gameDraws": 0
         }
@@ -1565,6 +1595,23 @@
     }
   ],
   "tournamentPerformances": [
+    {
+      "tournamentId": "531058",
+      "date": "2026-12-18T00:01:15Z",
+      "dateDisplay": "December 17, 2026",
+      "playerCount": 19,
+      "trophyCount": 2,
+      "roundCount": 3,
+      "rank": 19,
+      "points": 0,
+      "matchRecord": "0-3-0",
+      "matchWinPercentage": 0,
+      "gameWins": 1,
+      "gameLosses": 6,
+      "gameDraws": 0,
+      "gameWinPercentage": 0.3333333,
+      "deck": "Survival Welder"
+    },
     {
       "tournamentId": "521246",
       "date": "2026-12-04T00:07:05Z",

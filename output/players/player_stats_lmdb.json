@@ -2,25 +2,25 @@
   "username": "LMDB",
   "displayName": "LMDB",
   "overallStats": {
-    "totalTournaments": 8,
-    "totalPoints": 18,
-    "totalMatches": 24,
-    "matchRecord": "6-18-0",
-    "matchWinPercentage": 0.25,
-    "gameRecord": "16-37-1",
-    "gameWinPercentage": 0.2962962962962963,
+    "totalTournaments": 9,
+    "totalPoints": 21,
+    "totalMatches": 27,
+    "matchRecord": "7-20-0",
+    "matchWinPercentage": 0.25925925925925924,
+    "gameRecord": "18-41-1",
+    "gameWinPercentage": 0.3,
     "trophies": 0,
     "belts": 0
   },
   "leagueStats": [
     {
       "leagueName": "Q4 2026",
-      "events": 5,
-      "points": 12,
-      "matchRecord": "4-11-0",
-      "matchWinPercentage": 0.26666666666666666,
-      "gameRecord": "12-22-1",
-      "gameWinPercentage": 0.35714285714285715
+      "events": 6,
+      "points": 15,
+      "matchRecord": "5-13-0",
+      "matchWinPercentage": 0.2777777777777778,
+      "gameRecord": "14-26-1",
+      "gameWinPercentage": 0.35365853658536583
     },
     {
       "leagueName": "Q3 2026",
@@ -45,6 +45,20 @@
       "gameLosses": 19,
       "gameDraws": 1,
       "gameWinPercentage": 0.25,
+      "trophies": 0
+    },
+    {
+      "deckName": "Pox",
+      "events": 1,
+      "matchWins": 1,
+      "matchLosses": 2,
+      "matchDraws": 0,
+      "matchRecord": "1-2-0",
+      "matchWinPercentage": 0.3333333333333333,
+      "gameWins": 2,
+      "gameLosses": 4,
+      "gameDraws": 0,
+      "gameWinPercentage": 0.3333333333333333,
       "trophies": 0
     },
     {
@@ -249,6 +263,56 @@
           "result": "L",
           "playerDeck": "GB Survival Contamination",
           "opponentDeck": "Moneyball Black",
+          "playerGameWins": 0,
+          "opponentGameWins": 2,
+          "gameDraws": 0
+        }
+      ]
+    },
+    {
+      "opponentUsername": "BryanGulotta",
+      "opponentDisplayName": "bryan gulotta",
+      "matchesPlayed": 1,
+      "matchWins": 0,
+      "matchLosses": 1,
+      "matchDraws": 0,
+      "matchWinPercentage": 0,
+      "gameWins": 0,
+      "gameLosses": 2,
+      "gameDraws": 0,
+      "gameWinPercentage": 0,
+      "matches": [
+        {
+          "tournamentId": "531058",
+          "dateDisplay": "December 17, 2026",
+          "result": "L",
+          "playerDeck": "Pox",
+          "opponentDeck": "Oath",
+          "playerGameWins": 0,
+          "opponentGameWins": 2,
+          "gameDraws": 0
+        }
+      ]
+    },
+    {
+      "opponentUsername": "tjndj",
+      "opponentDisplayName": "tjndj",
+      "matchesPlayed": 1,
+      "matchWins": 0,
+      "matchLosses": 1,
+      "matchDraws": 0,
+      "matchWinPercentage": 0,
+      "gameWins": 0,
+      "gameLosses": 2,
+      "gameDraws": 0,
+      "gameWinPercentage": 0,
+      "matches": [
+        {
+          "tournamentId": "531058",
+          "dateDisplay": "December 17, 2026",
+          "result": "L",
+          "playerDeck": "Pox",
+          "opponentDeck": "_",
           "playerGameWins": 0,
           "opponentGameWins": 2,
           "gameDraws": 0
@@ -532,6 +596,23 @@
     }
   ],
   "tournamentPerformances": [
+    {
+      "tournamentId": "531058",
+      "date": "2026-12-18T00:01:15Z",
+      "dateDisplay": "December 17, 2026",
+      "playerCount": 19,
+      "trophyCount": 2,
+      "roundCount": 3,
+      "rank": 16,
+      "points": 3,
+      "matchRecord": "1-2-0",
+      "matchWinPercentage": 0.3333333333333333,
+      "gameWins": 2,
+      "gameLosses": 4,
+      "gameDraws": 0,
+      "gameWinPercentage": 0.3333333,
+      "deck": "Pox"
+    },
     {
       "tournamentId": "505497",
       "date": "2026-11-13T00:19:11Z",
