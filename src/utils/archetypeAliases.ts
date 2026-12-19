@@ -137,6 +137,7 @@ export const archetypeAliases: Record<string, string> = {
   'UB Zombie Infestation': 'Zombie Infestation',
   'UB ZI': 'Zombie Infestation',
   'UZI': 'Zombie Infestation',
+  'ZIMS': 'Zombie Infestation',
   'Ubw Zombie Infestation': 'Zombie Infestation',
 
   // Chromatic Control variants

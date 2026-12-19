@@ -51,6 +51,7 @@ describe('normalizeDeckName', () => {
     ['Femeref Enchantress', 'Enchantress'],
     ['UB ZI', 'Zombie Infestation'],
     ['UZI', 'Zombie Infestation'],
+    ['ZIMS', 'Zombie Infestation'],
     ['Red Ponza', 'Ponza'],
     ['RecSur Rock', 'Survival'],
     ['RecSur NO Bombardment', 'Survival'],
